@@ -1,0 +1,46 @@
+name: Sync Futuristic Profile Telemetry
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [sync-profile]
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/sync_profile.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USERNAME: ${{ github.repository_owner }}
+        run: python .github/scripts/sync_profile.py
+
+      - name: Commit updated telemetry SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ .github/telemetry-cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(telemetry): sync live GitHub & npm HUD [skip ci]"
+            git push
+          else
+            echo "No telemetry changes."
+          fi

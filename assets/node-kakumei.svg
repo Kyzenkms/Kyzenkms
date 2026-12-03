@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="54" viewBox="0 0 208 54" role="img" aria-label="stream.kyzenhub.site">
+  <rect x="1" y="1" width="206" height="52" rx="11" fill="#070C15" stroke="#1A2E47" stroke-width="1.2"/>
+  <rect x="1" y="12" width="2.5" height="30" rx="1.2" fill="#F59E0B"/>
+  <circle cx="188" cy="18" r="3" fill="#F59E0B"/>
+  <text x="16" y="21" fill="#677F9E" font-size="9" font-weight="600" letter-spacing="1.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">NODE // STREAMING</text>
+  <text x="16" y="39" fill="#EDF4FF" font-size="12.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">stream.kyzenhub.site</text>
+</svg>

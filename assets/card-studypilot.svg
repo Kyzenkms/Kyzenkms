@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="168" viewBox="0 0 432 168" role="img" aria-label="StudyPilot system card">
+  <defs>
+    <linearGradient id="cbg-studypilot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070C15"/>
+      <stop offset="100%" stop-color="#0A1220"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="430" height="166" rx="14" fill="url(#cbg-studypilot)" stroke="#192C44" stroke-width="1.2"/>
+  <rect x="1" y="20" width="3" height="44" rx="1.5" fill="#818CF8"/>
+
+  <text x="22" y="26" fill="#818CF8" font-size="10" font-weight="700" letter-spacing="1.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">SYS-03 // AUTONOMOUS AGENT</text>
+  <text x="410" y="26" text-anchor="end" fill="#8BA2BF" font-size="10.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">100% Grounded</text>
+
+  <text x="22" y="56" fill="#F4F8FF" font-size="20" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">StudyPilot</text>
+  <text x="22" y="84" fill="#9FB3CC" font-size="12" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">Layered autonomous revision agent: BM25 RAG, SM-2</text>
+  <text x="22" y="102" fill="#9FB3CC" font-size="12" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">cadence &amp; SHA-256 hash-chained trap-safe verifier.</text>
+
+  
+    <g transform="translate(362, 42)">
+      <rect width="46" height="46" rx="10" fill="#111329" stroke="#282E5C"/>
+      <circle cx="15" cy="16" r="4" fill="none" stroke="#818CF8" stroke-width="2"/>
+      <circle cx="31" cy="23" r="4" fill="none" stroke="#00E5FF" stroke-width="2"/>
+      <circle cx="15" cy="31" r="4" fill="none" stroke="#10B981" stroke-width="2"/>
+      <line x1="18.6" y1="17.8" x2="27.4" y2="21.4" stroke="#64748B" stroke-width="1.6"/>
+      <line x1="27.4" y1="24.8" x2="18.6" y2="29.2" stroke="#64748B" stroke-width="1.6"/>
+    </g>
+  <rect x="22" y="128" width="68" height="22" rx="6" fill="#0D1726" stroke="#1D314B"/><text x="56.0" y="142.5" text-anchor="middle" fill="#9DB4D0" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Python</text><rect x="98" y="128" width="116" height="22" rx="6" fill="#0D1726" stroke="#1D314B"/><text x="156.0" y="142.5" text-anchor="middle" fill="#9DB4D0" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Agentware 2026</text><rect x="222" y="128" width="81" height="22" rx="6" fill="#0D1726" stroke="#1D314B"/><text x="262.5" y="142.5" text-anchor="middle" fill="#9DB4D0" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Zero-Leak</text>
+
+  <text x="410" y="142.5" text-anchor="end" fill="#5D7491" font-size="9.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">UPD 2026-11-30 ↗</text>
+</svg>

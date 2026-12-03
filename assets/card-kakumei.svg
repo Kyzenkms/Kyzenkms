@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="168" viewBox="0 0 432 168" role="img" aria-label="Kakumei system card">
+  <defs>
+    <linearGradient id="cbg-kakumei-streaming" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070C15"/>
+      <stop offset="100%" stop-color="#0A1220"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="430" height="166" rx="14" fill="url(#cbg-kakumei-streaming)" stroke="#192C44" stroke-width="1.2"/>
+  <rect x="1" y="20" width="3" height="44" rx="1.5" fill="#F59E0B"/>
+
+  <text x="22" y="26" fill="#F59E0B" font-size="10" font-weight="700" letter-spacing="1.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">SYS-04 // MEDIA ENGINE</text>
+  <text x="410" y="26" text-anchor="end" fill="#8BA2BF" font-size="10.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Web + Win + APK</text>
+
+  <text x="22" y="56" fill="#F4F8FF" font-size="20" font-weight="700" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">Kakumei</text>
+  <text x="22" y="84" fill="#9FB3CC" font-size="12" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">Cross-platform movies, series &amp; anime streaming</text>
+  <text x="22" y="102" fill="#9FB3CC" font-size="12" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">across Web, Windows &amp; Android with watch parties.</text>
+
+  
+    <g transform="translate(362, 42)">
+      <rect width="46" height="46" rx="10" fill="#1C140A" stroke="#473114"/>
+      <polygon points="18,14 33,23 18,32" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-linejoin="round"/>
+      <circle cx="23" cy="23" r="15" fill="none" stroke="#F59E0B" stroke-opacity="0.3" stroke-dasharray="6 4"/>
+    </g>
+  <rect x="22" y="128" width="81" height="22" rx="6" fill="#0D1726" stroke="#1D314B"/><text x="62.5" y="142.5" text-anchor="middle" fill="#9DB4D0" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">18 Themes</text><rect x="111" y="128" width="88" height="22" rx="6" fill="#0D1726" stroke="#1D314B"/><text x="155.0" y="142.5" text-anchor="middle" fill="#9DB4D0" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">No Account</text><rect x="207" y="128" width="109" height="22" rx="6" fill="#0D1726" stroke="#1D314B"/><text x="261.5" y="142.5" text-anchor="middle" fill="#9DB4D0" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">kyzenhub.site</text>
+
+  <text x="410" y="142.5" text-anchor="end" fill="#5D7491" font-size="9.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">UPD 2026-10-28 ↗</text>
+</svg>
