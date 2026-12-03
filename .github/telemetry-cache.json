@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 16:17 UTC",
+  "generated_at": "2026-12-03 16:36 UTC",
   "user": {
     "login": "Kyzenkms",
     "id": 197451162,
@@ -105,7 +105,7 @@
       "deployments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/deployments",
       "created_at": "2026-10-20T05:46:32Z",
       "updated_at": "2026-10-20T05:46:40Z",
-      "pushed_at": "2026-12-03T16:17:35Z",
+      "pushed_at": "2026-12-03T16:17:56Z",
       "git_url": "git://github.com/Kyzenkms/Kyzenkms.git",
       "ssh_url": "git@github.com:Kyzenkms/Kyzenkms.git",
       "clone_url": "https://github.com/Kyzenkms/Kyzenkms.git",
@@ -139,11 +139,11 @@
       "watchers": 0,
       "default_branch": "main",
       "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
       }
     },
     {
@@ -262,11 +262,11 @@
       "watchers": 33,
       "default_branch": "main",
       "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
       }
     },
     {
@@ -378,11 +378,11 @@
       "watchers": 0,
       "default_branch": "main",
       "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
       }
     },
     {
@@ -494,11 +494,11 @@
       "watchers": 0,
       "default_branch": "main",
       "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
       }
     },
     {
@@ -610,11 +610,11 @@
       "watchers": 0,
       "default_branch": "main",
       "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
       }
     },
     {
@@ -738,11 +738,11 @@
       "watchers": 0,
       "default_branch": "main",
       "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
       }
     },
     {
@@ -848,11 +848,11 @@
       "watchers": 0,
       "default_branch": "main",
       "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
       }
     },
     {
@@ -976,11 +976,11 @@
       "watchers": 5,
       "default_branch": "main",
       "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
       }
     },
     {
@@ -1095,11 +1095,11 @@
       "watchers": 0,
       "default_branch": "master",
       "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
       }
     }
   ],

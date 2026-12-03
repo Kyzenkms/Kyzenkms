@@ -1,86 +1,115 @@
 <div align="center">
 
 <a href="https://github.com/Kyzenkms">
-  <img src="./assets/hero-banner.svg" width="880" alt="Kyzen — Autonomous AI Agents, MCP Systems & Real-Time Web Software" />
+  <img src="./assets/hero-banner.svg" width="880" alt="Kyzen — Approval-gated AI agents, MCP control servers, and real-time software" />
 </a>
 
-<br />
-
-<img src="./assets/telemetry-hud.svg" width="880" alt="Live GitHub Signal Telemetry & Stack Distribution" />
-
-<br />
-
-<table>
-  <tr>
-    <td align="center" width="440">
-      <a href="https://github.com/Kyzenkms/spicetify-jam">
-        <img src="./assets/card-spicetify-jam.svg" width="432" alt="Spicetify Jam — Real-Time Shared Spotify Listening" />
-      </a>
-    </td>
-    <td align="center" width="440">
-      <a href="https://github.com/Kyzenkms/solisk-pc-mcp">
-        <img src="./assets/card-solisk-mcp.svg" width="432" alt="Solisk PC MCP — 97 Approval-Gated PC Control Tools" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="440">
-      <a href="https://github.com/Kyzenkms/studypilot">
-        <img src="./assets/card-studypilot.svg" width="432" alt="StudyPilot — Autonomous Revision Agent for Agentware 2026" />
-      </a>
-    </td>
-    <td align="center" width="440">
-      <a href="https://github.com/Kyzenkms/kakumei-streaming">
-        <img src="./assets/card-kakumei.svg" width="432" alt="Kakumei — Cross-Platform Streaming App" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<img src="./assets/flight-recorder.svg" width="880" alt="Live Flight Recorder — Recent Repository Signals" />
-
-<br />
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://solisk.org">
-        <img src="./assets/node-solisk.svg" width="208" alt="solisk.org" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://stream.kyzenhub.site">
-        <img src="./assets/node-kakumei.svg" width="208" alt="stream.kyzenhub.site" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://ai.solisk.org">
-        <img src="./assets/node-ai-relays.svg" width="208" alt="ai.solisk.org" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.npmjs.com/package/solisk">
-        <img src="./assets/node-npm.svg" width="208" alt="npm: solisk" />
-      </a>
-    </td>
-  </tr>
-</table>
-
 </div>
 
-### Secondary Modules & Utilities
+<br />
 
-| Module | Domain | Stack | Live / Repo |
-| :--- | :--- | :--- | :--- |
-| **Free AI Providers** | Benchmark directory, latency scanner & client config generator for AI API relays | `HTML` · `Benchmarks` | [ai.solisk.org](https://ai.solisk.org) · [Repo](https://github.com/Kyzenkms/free-ai-providers) |
-| **Rebook** | Autonomous meeting rescheduling agent with verifiable calendar & mail updates | `Python` · `MCP` | [Repo](https://github.com/Kyzenkms/rebook) |
-| **MHT-CET Auto Selector** | Chrome extension automating MHT-CET option form lists from Excel / PDF | `JavaScript` · `Chrome` | [Repo](https://github.com/Kyzenkms/mhtcet-auto-selector) |
-| **Antigravity Conversation Fix** | Restores missing & unordered conversation history in Google Antigravity | `Python` · `Tooling` | [Repo](https://github.com/Kyzenkms/antigravity-conversation-fix) |
+## Solisk PC MCP
 
----
+<table>
+  <tr>
+    <td width="460" valign="top">
+      <a href="https://solisk.org">
+        <img src="./assets/brands/solisk-scene.jpg" width="440" alt="Solisk PC MCP workstation showcase" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/Kyzenkms/solisk-pc-mcp">
+        <img src="./assets/brands/solisk-logo.png" width="44" alt="Solisk mark" />
+      </a>
+      <p><strong>Give trusted AI clients approval-gated control of your PC.</strong></p>
+      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>287</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
+      <p>
+        <a href="https://solisk.org">solisk.org</a> &nbsp;/&nbsp;
+        <a href="https://github.com/Kyzenkms/solisk-pc-mcp">Source</a> &nbsp;/&nbsp;
+        <a href="https://www.npmjs.com/package/solisk"><code>npm install -g solisk</code></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+## StudyPilot
+
+<table>
+  <tr>
+    <td valign="middle">
+      <p><strong>Layered autonomous revision agent built for Agentware 2026.</strong></p>
+      <p>Converts raw messy study notes into priority revision schedules, practice quizzes, and calendar exports without letting untrusted input alter system instructions. Runs with 20/20 trap-pack immunity, BM25 grounded retrieval, SM-2 spaced repetition, SHA-256 hash-chained audit traces, and a local safety monitor.</p>
+      <p>
+        <a href="https://github.com/Kyzenkms/studypilot">Repository</a> &nbsp;/&nbsp;
+        <a href="https://github.com/Kyzenkms/studypilot/blob/main/JUDGES.md">Verification Proof</a>
+      </p>
+    </td>
+    <td width="460" valign="top">
+      <a href="https://github.com/Kyzenkms/studypilot">
+        <img src="./assets/brands/studypilot-studio.jpg" width="440" alt="StudyPilot Schedule & Focus Studio" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+## Consumer Software
+
+<table>
+  <tr>
+    <td width="82" valign="top" align="center">
+      <a href="https://github.com/Kyzenkms/spicetify-jam">
+        <img src="./assets/brands/spicetify-jam.png" width="64" alt="Spicetify Jam" />
+      </a>
+    </td>
+    <td width="358" valign="top">
+      <strong><a href="https://github.com/Kyzenkms/spicetify-jam">Spicetify Jam</a></strong><br />
+      <sub><!-- JAM_STARS:START --><strong>33</strong> stars<!-- JAM_STARS:END --> · TypeScript · WebRTC P2P</sub><br /><br />
+      Shared Spotify listening directly inside Spotify Desktop with millisecond playback sync, collaborative party queue, guest controls, and live listener avatars.
+    </td>
+    <td width="82" valign="top" align="center">
+      <a href="https://stream.kyzenhub.site">
+        <img src="./assets/brands/kakumei-mark.svg" width="60" alt="Kakumei" />
+      </a>
+    </td>
+    <td width="358" valign="top">
+      <strong><a href="https://github.com/Kyzenkms/kakumei-streaming">Kakumei</a></strong><br />
+      <sub>Web, Windows &amp; Android · <a href="https://stream.kyzenhub.site">stream.kyzenhub.site</a></sub><br /><br />
+      Free movies, series, and anime client with synchronized watch parties, 18 built-in themes, multilingual support, and zero account friction.
+    </td>
+  </tr>
+</table>
+
+<br />
+
+## Telemetry & Signal Log
 
 <div align="center">
-  <sub>Custom obsidian SVG HUD generated directly from live GitHub REST & npm registry telemetry via <a href="./.github/scripts/sync_profile.py">sync_profile.py</a> &amp; <a href="./.github/workflows/update-profile.yml">GitHub Actions</a> — zero external badge/stat card proxies.</sub>
+  <img src="./assets/telemetry-strip.svg" width="880" alt="14-day public signal cadence and language distribution" />
 </div>
+
+<br />
+
+<!-- SIGNAL:START -->
+| UTC | Activity | Repository | Detail |
+| :--- | :--- | :--- | :--- |
+| `2026-12-03 14:33` | Issue | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | closed: Entire queue disappears |
+| `2026-12-03 14:33` | Comment | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | Commented on Entire queue disappears |
+| `2026-11-29 15:11` | Push | [`studypilot`](https://github.com/Kyzenkms/studypilot) | add INSTRUCTIONS.md: complete setup and run guide |
+| `2026-11-28 05:15` | Push | [`new-site`](https://github.com/Kyzenkms/new-site) | Demo data: real notes + planted traps |
+| `2026-11-28 05:15` | Push | [`new-site`](https://github.com/Kyzenkms/new-site) | One-command demo |
+<!-- SIGNAL:END -->
+
+<br />
+
+### Additional Tools
+
+| Project | Purpose | Language | Links |
+| :--- | :--- | :--- | :--- |
+| **Free AI Providers** | Analytical benchmark directory, latency scanner, and config generator for free and trial AI relays | HTML | [ai.solisk.org](https://ai.solisk.org) · [Repo](https://github.com/Kyzenkms/free-ai-providers) |
+| **Rebook** | Autonomous meeting rescheduling agent with verifiable calendar and mail updates | Python | [Repo](https://github.com/Kyzenkms/rebook) |
+| **MHT-CET Auto Selector** | Chrome extension automating option form preference lists from Excel or PDF files | JavaScript | [Repo](https://github.com/Kyzenkms/mhtcet-auto-selector) |
+| **Antigravity Conversation Fix** | Repairs missing and unordered conversation history entries in Google Antigravity | Python | [Repo](https://github.com/Kyzenkms/antigravity-conversation-fix) |
