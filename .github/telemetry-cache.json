@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 16:38 UTC",
+  "generated_at": "2026-12-04 09:26 UTC",
   "user": {
     "login": "Kyzenkms",
     "id": 197451162,
@@ -105,13 +105,13 @@
       "deployments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/deployments",
       "created_at": "2026-10-20T05:46:32Z",
       "updated_at": "2026-10-20T05:46:40Z",
-      "pushed_at": "2026-12-03T16:38:31Z",
+      "pushed_at": "2026-12-03T16:38:54Z",
       "git_url": "git://github.com/Kyzenkms/Kyzenkms.git",
       "ssh_url": "git@github.com:Kyzenkms/Kyzenkms.git",
       "clone_url": "https://github.com/Kyzenkms/Kyzenkms.git",
       "svn_url": "https://github.com/Kyzenkms/Kyzenkms",
       "homepage": null,
-      "size": 0,
+      "size": 213,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": null,
@@ -221,7 +221,7 @@
       "clone_url": "https://github.com/Kyzenkms/spicetify-jam.git",
       "svn_url": "https://github.com/Kyzenkms/spicetify-jam",
       "homepage": "",
-      "size": 1473,
+      "size": 1474,
       "stargazers_count": 33,
       "watchers_count": 33,
       "language": "TypeScript",
@@ -1117,6 +1117,68 @@
   },
   "events": [
     {
+      "id": "29045608578",
+      "type": "PushEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1210208959,
+        "name": "Kyzenkms/spicetify-jam",
+        "url": "https://api.github.com/repos/Kyzenkms/spicetify-jam"
+      },
+      "payload": {
+        "repository_id": 1210208959,
+        "push_id": 53000682217,
+        "ref": "refs/heads/main",
+        "head": "c4f585591b3afe31ea1a9515382b6f18be742815",
+        "before": "8883266fcddbeb3adab4169d9d0268137d693aa1",
+        "commits": [
+          {
+            "message": "docs: redesign README layout and clean up navigation"
+          }
+        ]
+      },
+      "public": true,
+      "created_at": "2026-12-03T15:26:04Z"
+    },
+    {
+      "id": "29039389079",
+      "type": "PushEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1210208959,
+        "name": "Kyzenkms/spicetify-jam",
+        "url": "https://api.github.com/repos/Kyzenkms/spicetify-jam"
+      },
+      "payload": {
+        "repository_id": 1210208959,
+        "push_id": 52994188640,
+        "ref": "refs/heads/main",
+        "head": "d8c55344c23482cb31a7bf5537544fa3056f9121",
+        "before": "4a7a3aa236a60550bdd4fc39cc5389101edee7f5",
+        "commits": [
+          {
+            "message": "chore(marketplace): add main entrypoint to manifest.json for Extensions listing"
+          }
+        ]
+      },
+      "public": true,
+      "created_at": "2026-12-03T14:40:52Z"
+    },
+    {
       "id": "22143879556",
       "type": "IssuesEvent",
       "actor": {
@@ -1499,12 +1561,7 @@
         "push_id": 52198511291,
         "ref": "refs/heads/main",
         "head": "dd3eff01e02237d668474acc2e577d34d2d8c344",
-        "before": "f33ff3e17ea9e3cd576c094fcd36de31097c0585",
-        "commits": [
-          {
-            "message": "Add output/.gitkeep (StudyPilot core loop)"
-          }
-        ]
+        "before": "f33ff3e17ea9e3cd576c094fcd36de31097c0585"
       },
       "public": true,
       "created_at": "2026-11-28T03:08:50Z"
@@ -1530,12 +1587,7 @@
         "push_id": 52198505968,
         "ref": "refs/heads/main",
         "head": "51d0d3a7acb19882071f2b8aa851bbaf5bc1f5ae",
-        "before": "3e43cd2f26466ca634162f6df2e653da9a2dffff",
-        "commits": [
-          {
-            "message": "Add requirements.txt (StudyPilot core loop)"
-          }
-        ]
+        "before": "3e43cd2f26466ca634162f6df2e653da9a2dffff"
       },
       "public": true,
       "created_at": "2026-11-28T03:08:45Z"
@@ -2560,7 +2612,7 @@
               "state": "uploaded",
               "size": 177818,
               "digest": "sha256:9b9957c6d47177b1832b2f68359b19704a88d3e5b86bb110290acd147a42b819",
-              "download_count": 83,
+              "download_count": 84,
               "created_at": "2026-11-05T19:03:11Z",
               "updated_at": "2026-11-05T19:03:11Z",
               "browser_download_url": "https://github.com/Kyzenkms/spicetify-jam/releases/download/v1.4.2/spicetify-jam.js"

@@ -96,11 +96,11 @@
 <!-- SIGNAL:START -->
 | UTC | Activity | Repository | Detail |
 | :--- | :--- | :--- | :--- |
+| `2026-12-03 15:26` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | docs: redesign README layout and clean up navigation |
+| `2026-12-03 14:40` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | chore(marketplace): add main entrypoint to manifest.json for Extensions… |
 | `2026-12-03 14:33` | Issue | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | closed: Entire queue disappears |
 | `2026-12-03 14:33` | Comment | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | Commented on Entire queue disappears |
 | `2026-11-29 15:11` | Push | [`studypilot`](https://github.com/Kyzenkms/studypilot) | add INSTRUCTIONS.md: complete setup and run guide |
-| `2026-11-28 05:15` | Push | [`new-site`](https://github.com/Kyzenkms/new-site) | Demo data: real notes + planted traps |
-| `2026-11-28 05:15` | Push | [`new-site`](https://github.com/Kyzenkms/new-site) | One-command demo |
 <!-- SIGNAL:END -->
 
 <br />
