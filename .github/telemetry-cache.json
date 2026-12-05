@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 20:10 UTC",
+  "generated_at": "2026-12-05 05:30 UTC",
   "user": {
     "login": "Kyzenkms",
     "id": 197451162,
@@ -105,13 +105,13 @@
       "deployments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/deployments",
       "created_at": "2026-10-20T05:46:32Z",
       "updated_at": "2026-10-20T05:46:40Z",
-      "pushed_at": "2026-12-04T09:26:48Z",
+      "pushed_at": "2026-12-04T20:10:31Z",
       "git_url": "git://github.com/Kyzenkms/Kyzenkms.git",
       "ssh_url": "git@github.com:Kyzenkms/Kyzenkms.git",
       "clone_url": "https://github.com/Kyzenkms/Kyzenkms.git",
       "svn_url": "https://github.com/Kyzenkms/Kyzenkms",
       "homepage": null,
-      "size": 216,
+      "size": 219,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": null,
@@ -1117,6 +1117,37 @@
   },
   "events": [
     {
+      "id": "29178835203",
+      "type": "PushEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1210208959,
+        "name": "Kyzenkms/spicetify-jam",
+        "url": "https://api.github.com/repos/Kyzenkms/spicetify-jam"
+      },
+      "payload": {
+        "repository_id": 1210208959,
+        "push_id": 52993315133,
+        "ref": "refs/heads/main",
+        "head": "4a7a3aa236a60550bdd4fc39cc5389101edee7f5",
+        "before": "6b3c773d330a07b0fe1e02b292d0157105964198",
+        "commits": [
+          {
+            "message": "docs: add update one-liner commands to README"
+          }
+        ]
+      },
+      "public": true,
+      "created_at": "2026-12-03T14:34:44Z"
+    },
+    {
       "id": "29107016514",
       "type": "PushEvent",
       "actor": {
@@ -1530,12 +1561,7 @@
         "push_id": 52207047709,
         "ref": "refs/heads/main",
         "head": "9fda7e25f8e4f9fab42067e5806eb9885f535664",
-        "before": "8029f0b1ac2e4c7f8003df14ddca468ce5fc2bb9",
-        "commits": [
-          {
-            "message": "One-command demo"
-          }
-        ]
+        "before": "8029f0b1ac2e4c7f8003df14ddca468ce5fc2bb9"
       },
       "public": true,
       "created_at": "2026-11-28T05:15:19Z"
@@ -2638,7 +2664,7 @@
               "state": "uploaded",
               "size": 177818,
               "digest": "sha256:9b9957c6d47177b1832b2f68359b19704a88d3e5b86bb110290acd147a42b819",
-              "download_count": 85,
+              "download_count": 86,
               "created_at": "2026-11-05T19:03:11Z",
               "updated_at": "2026-11-05T19:03:11Z",
               "browser_download_url": "https://github.com/Kyzenkms/spicetify-jam/releases/download/v1.4.2/spicetify-jam.js"

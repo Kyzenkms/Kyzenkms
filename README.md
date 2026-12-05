@@ -96,11 +96,11 @@
 <!-- SIGNAL:START -->
 | UTC | Activity | Repository | Detail |
 | :--- | :--- | :--- | :--- |
+| `2026-12-03 14:34` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | docs: add update one-liner commands to README |
 | `2026-12-03 15:23` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | docs: remove temporary #1 Last Updated badge from README |
 | `2026-12-03 15:26` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | docs: redesign README layout and clean up navigation |
 | `2026-12-03 14:40` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | chore(marketplace): add main entrypoint to manifest.json for Extensions… |
 | `2026-12-03 14:33` | Issue | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | closed: Entire queue disappears |
-| `2026-12-03 14:33` | Comment | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | Commented on Entire queue disappears |
 <!-- SIGNAL:END -->
 
 <br />
