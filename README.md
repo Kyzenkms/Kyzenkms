@@ -22,7 +22,7 @@
         <img src="./assets/brands/solisk-logo.png" width="44" alt="Solisk mark" />
       </a>
       <p><strong>Give trusted AI clients approval-gated control of your PC.</strong></p>
-      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>277</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
+      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>280</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
       <p>
         <a href="https://solisk.org">solisk.org</a> &nbsp;/&nbsp;
         <a href="https://github.com/Kyzenkms/solisk-pc-mcp">Source</a> &nbsp;/&nbsp;
@@ -96,11 +96,11 @@
 <!-- SIGNAL:START -->
 | UTC | Activity | Repository | Detail |
 | :--- | :--- | :--- | :--- |
+| `2026-12-03 16:09` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | docs: redesign README layout and clean up navigation |
+| `2026-12-03 16:38` | Push | [`Kyzenkms`](https://github.com/Kyzenkms/Kyzenkms) | design: anti-slop obsidian editorial README with monolith artwork and r… |
 | `2026-12-03 14:34` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | docs: add update one-liner commands to README |
 | `2026-12-03 15:23` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | docs: remove temporary #1 Last Updated badge from README |
-| `2026-12-03 15:26` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | docs: redesign README layout and clean up navigation |
 | `2026-12-03 14:40` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | chore(marketplace): add main entrypoint to manifest.json for Extensions… |
-| `2026-12-03 14:33` | Issue | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | closed: Entire queue disappears |
 <!-- SIGNAL:END -->
 
 <br />

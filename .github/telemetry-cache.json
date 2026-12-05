@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 05:30 UTC",
+  "generated_at": "2026-12-05 14:58 UTC",
   "user": {
     "login": "Kyzenkms",
     "id": 197451162,
@@ -28,7 +28,7 @@
     "hireable": null,
     "bio": null,
     "twitter_username": null,
-    "public_repos": 18,
+    "public_repos": 19,
     "public_gists": 1,
     "followers": 2,
     "following": 1,
@@ -36,6 +36,122 @@
     "updated_at": "2026-11-28T05:53:35Z"
   },
   "repos": [
+    {
+      "id": 1484516187,
+      "node_id": "R_kgDOWHvrWw",
+      "name": "drivepull-by-solisk",
+      "full_name": "Kyzenkms/drivepull-by-solisk",
+      "private": false,
+      "owner": {
+        "login": "Kyzenkms",
+        "id": 197451162,
+        "node_id": "U_kgDOC8Tdmg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "html_url": "https://github.com/Kyzenkms",
+        "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+        "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+        "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+        "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+        "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/Kyzenkms/drivepull-by-solisk",
+      "description": "Pull Google Drive assets straight into your After Effects timeline \u2014 free & open source by Solisk.",
+      "fork": false,
+      "url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk",
+      "forks_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/forks",
+      "keys_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/teams",
+      "hooks_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/hooks",
+      "issue_events_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/events",
+      "assignees_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/tags",
+      "blobs_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/languages",
+      "stargazers_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/stargazers",
+      "contributors_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/contributors",
+      "subscribers_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/subscribers",
+      "subscription_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/subscription",
+      "commits_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/merges",
+      "archive_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/downloads",
+      "issues_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/labels{/name}",
+      "releases_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/Kyzenkms/drivepull-by-solisk/deployments",
+      "created_at": "2026-12-05T09:36:32Z",
+      "updated_at": "2026-12-05T09:36:45Z",
+      "pushed_at": "2026-12-05T09:42:12Z",
+      "git_url": "git://github.com/Kyzenkms/drivepull-by-solisk.git",
+      "ssh_url": "git@github.com:Kyzenkms/drivepull-by-solisk.git",
+      "clone_url": "https://github.com/Kyzenkms/drivepull-by-solisk.git",
+      "svn_url": "https://github.com/Kyzenkms/drivepull-by-solisk",
+      "homepage": null,
+      "size": 2439,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "JavaScript",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
     {
       "id": 1426560764,
       "node_id": "R_kgDOVQeW_A",
@@ -105,13 +221,13 @@
       "deployments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/deployments",
       "created_at": "2026-10-20T05:46:32Z",
       "updated_at": "2026-10-20T05:46:40Z",
-      "pushed_at": "2026-12-04T20:10:31Z",
+      "pushed_at": "2026-12-05T05:30:20Z",
       "git_url": "git://github.com/Kyzenkms/Kyzenkms.git",
       "ssh_url": "git@github.com:Kyzenkms/Kyzenkms.git",
       "clone_url": "https://github.com/Kyzenkms/Kyzenkms.git",
       "svn_url": "https://github.com/Kyzenkms/Kyzenkms",
       "homepage": null,
-      "size": 219,
+      "size": 220,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": null,
@@ -1104,18 +1220,81 @@
     }
   ],
   "lang_bytes": {
+    "JavaScript": 1963493,
+    "HTML": 333499,
+    "CSS": 263315,
+    "Batchfile": 1354,
+    "Shell": 34045,
     "TypeScript": 312941,
-    "CSS": 224266,
-    "JavaScript": 1821720,
     "PowerShell": 12224,
-    "Shell": 32935,
     "Python": 1034934,
     "Dockerfile": 2783,
     "Makefile": 826,
-    "HTML": 287805,
     "C#": 3040
   },
   "events": [
+    {
+      "id": "29211444207",
+      "type": "PushEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1210208959,
+        "name": "Kyzenkms/spicetify-jam",
+        "url": "https://api.github.com/repos/Kyzenkms/spicetify-jam"
+      },
+      "payload": {
+        "repository_id": 1210208959,
+        "push_id": 53006851829,
+        "ref": "refs/heads/main",
+        "head": "57a8d89893adc35e5ed2590f902b3f4484ea9ca4",
+        "before": "c4f585591b3afe31ea1a9515382b6f18be742815",
+        "commits": [
+          {
+            "message": "docs: redesign README layout and clean up navigation"
+          }
+        ]
+      },
+      "public": true,
+      "created_at": "2026-12-03T16:09:52Z"
+    },
+    {
+      "id": "29196824839",
+      "type": "PushEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1426560764,
+        "name": "Kyzenkms/Kyzenkms",
+        "url": "https://api.github.com/repos/Kyzenkms/Kyzenkms"
+      },
+      "payload": {
+        "repository_id": 1426560764,
+        "push_id": 53010790675,
+        "ref": "refs/heads/main",
+        "head": "1c40159b565367138b97e64844787cf6f0b02a91",
+        "before": "2b0adf6cfbf91e6c99123882945984f623135ca8",
+        "commits": [
+          {
+            "message": "design: anti-slop obsidian editorial README with monolith artwork and real product assets"
+          }
+        ]
+      },
+      "public": true,
+      "created_at": "2026-12-03T16:38:32Z"
+    },
     {
       "id": "29178835203",
       "type": "PushEvent",
@@ -1499,12 +1678,7 @@
         "push_id": 52360666265,
         "ref": "refs/heads/main",
         "head": "10de48e9ef32f81fca1139a3a36edaa0a8d26375",
-        "before": "033a99bdc074bc7f67cabc4b5657b48f54098942",
-        "commits": [
-          {
-            "message": "add INSTRUCTIONS.md: complete setup and run guide"
-          }
-        ]
+        "before": "033a99bdc074bc7f67cabc4b5657b48f54098942"
       },
       "public": true,
       "created_at": "2026-11-29T15:11:41Z"
@@ -1530,12 +1704,7 @@
         "push_id": 52207071871,
         "ref": "refs/heads/main",
         "head": "a0551bf76adf9d71767b6fc6f3b98f91193d2135",
-        "before": "7e3f4da099f00e6815b11edf219b4d89e6ff1900",
-        "commits": [
-          {
-            "message": "Demo data: real notes + planted traps"
-          }
-        ]
+        "before": "7e3f4da099f00e6815b11edf219b4d89e6ff1900"
       },
       "public": true,
       "created_at": "2026-11-28T05:15:40Z"
@@ -3109,32 +3278,7 @@
       },
       "public": true,
       "created_at": "2026-11-05T14:55:34Z"
-    },
-    {
-      "id": "26188740168",
-      "type": "DeleteEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1415828857,
-        "name": "Kyzenkms/solisk-pc-mcp",
-        "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp"
-      },
-      "payload": {
-        "ref": "rewrite/release-v2",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/rewrite/release-v2",
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-11-04T10:05:40Z"
     }
   ],
-  "solisk_npm_30d": 277
+  "solisk_npm_30d": 280
 }
