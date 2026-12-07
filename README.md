@@ -22,7 +22,7 @@
         <img src="./assets/brands/solisk-logo.png" width="44" alt="Solisk mark" />
       </a>
       <p><strong>Give trusted AI clients approval-gated control of your PC.</strong></p>
-      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>301</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
+      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>304</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
       <p>
         <a href="https://solisk.org">solisk.org</a> &nbsp;/&nbsp;
         <a href="https://github.com/Kyzenkms/solisk-pc-mcp">Source</a> &nbsp;/&nbsp;
@@ -96,11 +96,11 @@
 <!-- SIGNAL:START -->
 | UTC | Activity | Repository | Detail |
 | :--- | :--- | :--- | :--- |
+| `2026-12-07 17:46` | Release | [`kakumei-streaming`](https://github.com/Kyzenkms/kakumei-streaming) | Published v2.0.0 |
 | `2026-12-05 09:42` | Push | [`drivepull-by-solisk`](https://github.com/Kyzenkms/drivepull-by-solisk) | Add Solisk landing page files (site/) |
 | `2026-12-05 09:41` | Push | [`drivepull-by-solisk`](https://github.com/Kyzenkms/drivepull-by-solisk) | Add Solisk landing page (site/) |
 | `2026-12-03 16:09` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | docs: redesign README layout and clean up navigation |
 | `2026-12-03 16:38` | Push | [`Kyzenkms`](https://github.com/Kyzenkms/Kyzenkms) | design: anti-slop obsidian editorial README with monolith artwork and r… |
-| `2026-12-03 14:34` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | docs: add update one-liner commands to README |
 <!-- SIGNAL:END -->
 
 <br />
