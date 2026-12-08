@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 09:15 UTC",
+  "generated_at": "2026-12-08 22:54 UTC",
   "user": {
     "login": "Kyzenkms",
     "id": 197451162,
@@ -33,7 +33,7 @@
     "followers": 2,
     "following": 1,
     "created_at": "2025-02-02T04:04:57Z",
-    "updated_at": "2026-11-28T05:53:35Z"
+    "updated_at": "2026-12-08T12:09:46Z"
   },
   "repos": [
     {
@@ -105,13 +105,13 @@
       "deployments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/deployments",
       "created_at": "2026-10-20T05:46:32Z",
       "updated_at": "2026-10-20T05:46:40Z",
-      "pushed_at": "2026-12-07T18:02:03Z",
+      "pushed_at": "2026-12-08T09:16:00Z",
       "git_url": "git://github.com/Kyzenkms/Kyzenkms.git",
       "ssh_url": "git@github.com:Kyzenkms/Kyzenkms.git",
       "clone_url": "https://github.com/Kyzenkms/Kyzenkms.git",
       "svn_url": "https://github.com/Kyzenkms/Kyzenkms",
       "homepage": null,
-      "size": 295,
+      "size": 296,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": null,
@@ -461,7 +461,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "license": null,
       "allow_forking": true,
       "is_template": false,
@@ -484,7 +484,7 @@
       ],
       "visibility": "public",
       "forks": 3,
-      "open_issues": 1,
+      "open_issues": 0,
       "watchers": 34,
       "default_branch": "main",
       "permissions": {
@@ -871,7 +871,7 @@
         "site_admin": false
       },
       "html_url": "https://github.com/Kyzenkms/solisk-pc-mcp",
-      "description": "PC Control MCP \u2014 give trusted AI clients secure control of your Windows PC (MCP server + desktop app + cloud relay).",
+      "description": "Open-source MCP server for your PC: local files and Git, a Windows control app, a cross-platform CLI, and an optional self-hosted relay.",
       "fork": false,
       "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp",
       "forks_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/forks",
@@ -911,7 +911,7 @@
       "releases_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases{/id}",
       "deployments_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/deployments",
       "created_at": "2026-10-12T16:04:01Z",
-      "updated_at": "2026-11-04T10:10:15Z",
+      "updated_at": "2026-12-08T15:14:44Z",
       "pushed_at": "2026-11-04T10:07:58Z",
       "git_url": "git://github.com/Kyzenkms/solisk-pc-mcp.git",
       "ssh_url": "git@github.com:Kyzenkms/solisk-pc-mcp.git",
@@ -1234,6 +1234,133 @@
   },
   "events": [
     {
+      "id": "29533036035",
+      "type": "PushEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1221427171,
+        "name": "Kyzenkms/kakumei-streaming",
+        "url": "https://api.github.com/repos/Kyzenkms/kakumei-streaming"
+      },
+      "payload": {
+        "repository_id": 1221427171,
+        "push_id": 53574274083,
+        "ref": "refs/heads/main",
+        "head": "472fa3df4cb4ae4413cb68c1d5b4834dfdaa4411",
+        "before": "ee55c86a5bc4e019e20947bd150ed74c158cb31b",
+        "commits": [
+          {
+            "message": "feat: add Kakumei 2.0 (Newer UI) option & dual-tier glassmorphic update system"
+          }
+        ]
+      },
+      "public": true,
+      "created_at": "2026-12-07T16:57:37Z"
+    },
+    {
+      "id": "22678984821",
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1210208959,
+        "name": "Kyzenkms/spicetify-jam",
+        "url": "https://api.github.com/repos/Kyzenkms/spicetify-jam"
+      },
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "url": "https://api.github.com/repos/Kyzenkms/spicetify-jam/issues/24",
+          "repository_url": "https://api.github.com/repos/Kyzenkms/spicetify-jam",
+          "labels_url": "https://api.github.com/repos/Kyzenkms/spicetify-jam/issues/24/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Kyzenkms/spicetify-jam/issues/24/comments",
+          "events_url": "https://api.github.com/repos/Kyzenkms/spicetify-jam/issues/24/events",
+          "html_url": "https://github.com/Kyzenkms/spicetify-jam/issues/24",
+          "id": 6191223198,
+          "node_id": "I_kwDOSCJSv88AAAABcQaRng",
+          "number": 24,
+          "title": "Not working on free accounts",
+          "user": {
+            "login": "aminekun90",
+            "id": 25846843,
+            "node_id": "MDQ6VXNlcjI1ODQ2ODQz",
+            "avatar_url": "https://avatars.githubusercontent.com/u/25846843?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/aminekun90",
+            "html_url": "https://github.com/aminekun90",
+            "followers_url": "https://api.github.com/users/aminekun90/followers",
+            "following_url": "https://api.github.com/users/aminekun90/following{/other_user}",
+            "gists_url": "https://api.github.com/users/aminekun90/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/aminekun90/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/aminekun90/subscriptions",
+            "organizations_url": "https://api.github.com/users/aminekun90/orgs",
+            "repos_url": "https://api.github.com/users/aminekun90/repos",
+            "events_url": "https://api.github.com/users/aminekun90/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/aminekun90/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [],
+          "state": "closed",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 5,
+          "created_at": "2026-11-03T21:11:27Z",
+          "updated_at": "2026-12-08T12:14:28Z",
+          "closed_at": "2026-12-08T12:14:28Z",
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "As said in the title it's not working on free Spotify accounts you need premium to use this plugin.",
+          "reactions": {
+            "url": "https://api.github.com/repos/Kyzenkms/spicetify-jam/issues/24/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Kyzenkms/spicetify-jam/issues/24/timeline",
+          "performed_via_github_app": null,
+          "state_reason": "completed",
+          "pinned_comment": null
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-08T12:14:31Z"
+    },
+    {
       "id": "22575920791",
       "type": "ReleaseEvent",
       "actor": {
@@ -1356,7 +1483,7 @@
               "state": "uploaded",
               "size": 69127776,
               "digest": "sha256:08801197e7ea1e11782d8c583dae93c8934062f0a5eea6fc81a1777c6d8449b7",
-              "download_count": 0,
+              "download_count": 1,
               "created_at": "2026-12-08T08:04:36Z",
               "updated_at": "2026-12-08T08:05:05Z",
               "browser_download_url": "https://github.com/Kyzenkms/kakumei-streaming/releases/download/v2.0.0/kakumei-v2.0.0.apk"
@@ -1548,12 +1675,7 @@
         "push_id": 53000302270,
         "ref": "refs/heads/main",
         "head": "8883266fcddbeb3adab4169d9d0268137d693aa1",
-        "before": "e52f76b2fa19a2c4b745a25e027ad0968dc492a1",
-        "commits": [
-          {
-            "message": "docs: remove temporary #1 Last Updated badge from README"
-          }
-        ]
+        "before": "e52f76b2fa19a2c4b745a25e027ad0968dc492a1"
       },
       "public": true,
       "created_at": "2026-12-03T15:23:23Z"
@@ -2860,5 +2982,5 @@
       "created_at": "2026-05-05T04:55:29Z"
     }
   ],
-  "solisk_npm_30d": 304
+  "solisk_npm_30d": 302
 }
