@@ -67,7 +67,7 @@
     </td>
     <td width="358" valign="top">
       <strong><a href="https://github.com/Kyzenkms/spicetify-jam">Spicetify Jam</a></strong><br />
-      <sub><!-- JAM_STARS:START --><strong>33</strong> stars<!-- JAM_STARS:END --> · TypeScript · WebRTC P2P</sub><br /><br />
+      <sub><!-- JAM_STARS:START --><strong>34</strong> stars<!-- JAM_STARS:END --> · TypeScript · WebRTC P2P</sub><br /><br />
       Shared Spotify listening directly inside Spotify Desktop with millisecond playback sync, collaborative party queue, guest controls, and live listener avatars.
     </td>
     <td width="82" valign="top" align="center">
