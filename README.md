@@ -22,7 +22,7 @@
         <img src="./assets/brands/solisk-logo.png" width="44" alt="Solisk mark" />
       </a>
       <p><strong>Give trusted AI clients approval-gated control of your PC.</strong></p>
-      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>312</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
+      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>317</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
       <p>
         <a href="https://solisk.org">solisk.org</a> &nbsp;/&nbsp;
         <a href="https://github.com/Kyzenkms/solisk-pc-mcp">Source</a> &nbsp;/&nbsp;
@@ -67,7 +67,7 @@
     </td>
     <td width="358" valign="top">
       <strong><a href="https://github.com/Kyzenkms/spicetify-jam">Spicetify Jam</a></strong><br />
-      <sub><!-- JAM_STARS:START --><strong>34</strong> stars<!-- JAM_STARS:END --> · TypeScript · WebRTC P2P</sub><br /><br />
+      <sub><!-- JAM_STARS:START --><strong>35</strong> stars<!-- JAM_STARS:END --> · TypeScript · WebRTC P2P</sub><br /><br />
       Shared Spotify listening directly inside Spotify Desktop with millisecond playback sync, collaborative party queue, guest controls, and live listener avatars.
     </td>
     <td width="82" valign="top" align="center">
