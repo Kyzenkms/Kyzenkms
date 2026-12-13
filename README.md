@@ -22,7 +22,7 @@
         <img src="./assets/brands/solisk-logo.png" width="44" alt="Solisk mark" />
       </a>
       <p><strong>Give trusted AI clients approval-gated control of your PC.</strong></p>
-      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>317</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
+      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>319</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
       <p>
         <a href="https://solisk.org">solisk.org</a> &nbsp;/&nbsp;
         <a href="https://github.com/Kyzenkms/solisk-pc-mcp">Source</a> &nbsp;/&nbsp;
@@ -96,11 +96,11 @@
 <!-- SIGNAL:START -->
 | UTC | Activity | Repository | Detail |
 | :--- | :--- | :--- | :--- |
+| `2026-12-11 05:26` | Push | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | site: merge live landing page into website/, apply audit fixes (#2) |
 | `2026-12-11 04:43` | Create | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | Created branch site/landing-merge-fixes |
 | `2026-12-11 05:26` | PR | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | merged: pull request |
 | `2026-12-11 04:43` | PR | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | opened: pull request |
 | `2026-12-07 16:57` | Push | [`kakumei-streaming`](https://github.com/Kyzenkms/kakumei-streaming) | feat: add Kakumei 2.0 (Newer UI) option & dual-tier glassmorphic update… |
-| `2026-12-08 12:14` | Issue | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | closed: Not working on free accounts |
 <!-- SIGNAL:END -->
 
 <br />
