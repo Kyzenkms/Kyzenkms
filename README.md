@@ -96,11 +96,11 @@
 <!-- SIGNAL:START -->
 | UTC | Activity | Repository | Detail |
 | :--- | :--- | :--- | :--- |
-| `2026-12-11 05:26` | Push | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | site: merge live landing page into website/, apply audit fixes (#2) |
-| `2026-12-11 04:43` | Create | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | Created branch site/landing-merge-fixes |
-| `2026-12-11 05:26` | PR | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | merged: pull request |
-| `2026-12-11 04:43` | PR | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | opened: pull request |
-| `2026-12-07 16:57` | Push | [`kakumei-streaming`](https://github.com/Kyzenkms/kakumei-streaming) | feat: add Kakumei 2.0 (Newer UI) option & dual-tier glassmorphic update… |
+| `2026-12-15 09:15` | PR | [`awesome-mcp-servers`](https://github.com/TensorBlock/awesome-mcp-servers) | merged: pull request |
+| `2026-12-14 13:09` | Create | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | Created branch feature/native-desktop-controls |
+| `2026-12-14 13:01` | Create | [`awesome-mcp-servers-tensorblock`](https://github.com/Kyzenkms/awesome-mcp-servers-tensorblock) | Created branch add-solisk |
+| `2026-12-14 13:14` | Release | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | Published desktop-preview.1 |
+| `2026-12-14 13:12` | PR | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | merged: pull request |
 <!-- SIGNAL:END -->
 
 <br />

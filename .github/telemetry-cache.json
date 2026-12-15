@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 11:51 UTC",
+  "generated_at": "2026-12-15 09:16 UTC",
   "user": {
     "login": "Kyzenkms",
     "id": 197451162,
@@ -28,124 +28,14 @@
     "hireable": null,
     "bio": null,
     "twitter_username": null,
-    "public_repos": 19,
+    "public_repos": 20,
     "public_gists": 1,
     "followers": 3,
-    "following": 1,
+    "following": 2,
     "created_at": "2025-02-02T04:04:57Z",
     "updated_at": "2026-12-11T17:07:00Z"
   },
   "repos": [
-    {
-      "id": 1426560764,
-      "node_id": "R_kgDOVQeW_A",
-      "name": "Kyzenkms",
-      "full_name": "Kyzenkms/Kyzenkms",
-      "private": false,
-      "owner": {
-        "login": "Kyzenkms",
-        "id": 197451162,
-        "node_id": "U_kgDOC8Tdmg",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "html_url": "https://github.com/Kyzenkms",
-        "followers_url": "https://api.github.com/users/Kyzenkms/followers",
-        "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
-        "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
-        "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
-        "repos_url": "https://api.github.com/users/Kyzenkms/repos",
-        "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
-        "type": "User",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "html_url": "https://github.com/Kyzenkms/Kyzenkms",
-      "description": "Building Solisk PC MCP and Kakumei",
-      "fork": false,
-      "url": "https://api.github.com/repos/Kyzenkms/Kyzenkms",
-      "forks_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/forks",
-      "keys_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/keys{/key_id}",
-      "collaborators_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/collaborators{/collaborator}",
-      "teams_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/teams",
-      "hooks_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/hooks",
-      "issue_events_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/issues/events{/number}",
-      "events_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/events",
-      "assignees_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/assignees{/user}",
-      "branches_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/branches{/branch}",
-      "tags_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/tags",
-      "blobs_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/git/blobs{/sha}",
-      "git_tags_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/git/tags{/sha}",
-      "git_refs_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/git/refs{/sha}",
-      "trees_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/git/trees{/sha}",
-      "statuses_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/statuses/{sha}",
-      "languages_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/languages",
-      "stargazers_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/stargazers",
-      "contributors_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/contributors",
-      "subscribers_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/subscribers",
-      "subscription_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/subscription",
-      "commits_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/commits{/sha}",
-      "git_commits_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/git/commits{/sha}",
-      "comments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/comments{/number}",
-      "issue_comment_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/issues/comments{/number}",
-      "contents_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/contents/{+path}",
-      "compare_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/compare/{base}...{head}",
-      "merges_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/merges",
-      "archive_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/{archive_format}{/ref}",
-      "downloads_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/downloads",
-      "issues_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/issues{/number}",
-      "pulls_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/pulls{/number}",
-      "milestones_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/milestones{/number}",
-      "notifications_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/notifications{?since,all,participating}",
-      "labels_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/labels{/name}",
-      "releases_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/releases{/id}",
-      "deployments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/deployments",
-      "created_at": "2026-10-20T05:46:32Z",
-      "updated_at": "2026-10-20T05:46:40Z",
-      "pushed_at": "2026-12-13T20:42:40Z",
-      "git_url": "git://github.com/Kyzenkms/Kyzenkms.git",
-      "ssh_url": "git@github.com:Kyzenkms/Kyzenkms.git",
-      "clone_url": "https://github.com/Kyzenkms/Kyzenkms.git",
-      "svn_url": "https://github.com/Kyzenkms/Kyzenkms",
-      "homepage": null,
-      "size": 349,
-      "stargazers_count": 0,
-      "watchers_count": 0,
-      "language": null,
-      "has_issues": true,
-      "has_projects": true,
-      "has_downloads": false,
-      "has_wiki": true,
-      "has_pages": false,
-      "has_discussions": false,
-      "forks_count": 0,
-      "mirror_url": null,
-      "archived": false,
-      "disabled": false,
-      "open_issues_count": 0,
-      "license": null,
-      "allow_forking": true,
-      "is_template": false,
-      "web_commit_signoff_required": false,
-      "has_pull_requests": true,
-      "pull_request_creation_policy": "all",
-      "topics": [],
-      "visibility": "public",
-      "forks": 0,
-      "open_issues": 0,
-      "watchers": 0,
-      "default_branch": "main",
-      "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
-      }
-    },
     {
       "id": 1415828857,
       "node_id": "R_kgDOVGPVeQ",
@@ -215,13 +105,13 @@
       "deployments_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/deployments",
       "created_at": "2026-10-12T16:04:01Z",
       "updated_at": "2026-12-08T15:14:44Z",
-      "pushed_at": "2026-12-11T05:26:02Z",
+      "pushed_at": "2026-12-14T13:14:20Z",
       "git_url": "git://github.com/Kyzenkms/solisk-pc-mcp.git",
       "ssh_url": "git@github.com:Kyzenkms/solisk-pc-mcp.git",
       "clone_url": "https://github.com/Kyzenkms/solisk-pc-mcp.git",
       "svn_url": "https://github.com/Kyzenkms/solisk-pc-mcp",
       "homepage": "https://solisk.org",
-      "size": 8012,
+      "size": 8033,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -261,6 +151,116 @@
         "remote-control",
         "windows"
       ],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
+    {
+      "id": 1426560764,
+      "node_id": "R_kgDOVQeW_A",
+      "name": "Kyzenkms",
+      "full_name": "Kyzenkms/Kyzenkms",
+      "private": false,
+      "owner": {
+        "login": "Kyzenkms",
+        "id": 197451162,
+        "node_id": "U_kgDOC8Tdmg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "html_url": "https://github.com/Kyzenkms",
+        "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+        "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+        "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+        "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+        "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/Kyzenkms/Kyzenkms",
+      "description": "Building Solisk PC MCP and Kakumei",
+      "fork": false,
+      "url": "https://api.github.com/repos/Kyzenkms/Kyzenkms",
+      "forks_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/forks",
+      "keys_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/teams",
+      "hooks_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/hooks",
+      "issue_events_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/events",
+      "assignees_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/tags",
+      "blobs_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/languages",
+      "stargazers_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/stargazers",
+      "contributors_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/contributors",
+      "subscribers_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/subscribers",
+      "subscription_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/subscription",
+      "commits_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/merges",
+      "archive_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/downloads",
+      "issues_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/labels{/name}",
+      "releases_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/deployments",
+      "created_at": "2026-10-20T05:46:32Z",
+      "updated_at": "2026-10-20T05:46:40Z",
+      "pushed_at": "2026-12-14T11:51:06Z",
+      "git_url": "git://github.com/Kyzenkms/Kyzenkms.git",
+      "ssh_url": "git@github.com:Kyzenkms/Kyzenkms.git",
+      "clone_url": "https://github.com/Kyzenkms/Kyzenkms.git",
+      "svn_url": "https://github.com/Kyzenkms/Kyzenkms",
+      "homepage": null,
+      "size": 350,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": null,
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
       "visibility": "public",
       "forks": 0,
       "open_issues": 0,
@@ -1220,10 +1220,10 @@
     }
   ],
   "lang_bytes": {
-    "JavaScript": 1966574,
+    "JavaScript": 1979290,
     "HTML": 350940,
     "CSS": 280517,
-    "Shell": 34045,
+    "Shell": 34664,
     "PowerShell": 12224,
     "C#": 3040,
     "Dockerfile": 2783,
@@ -1233,6 +1233,715 @@
     "Makefile": 826
   },
   "events": [
+    {
+      "id": "23517943241",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 960225366,
+        "name": "TensorBlock/awesome-mcp-servers",
+        "url": "https://api.github.com/repos/TensorBlock/awesome-mcp-servers"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 9672,
+        "pull_request": {
+          "url": "https://api.github.com/repos/TensorBlock/awesome-mcp-servers/pulls/9672",
+          "id": 5821913035,
+          "number": 9672,
+          "head": {
+            "ref": "add-solisk",
+            "sha": "f51e27a8b6b98647624cb0c539bf918e47b5469a",
+            "repo": {
+              "id": 1496337438,
+              "url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock",
+              "name": "awesome-mcp-servers-tensorblock"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "740ee1b2f44c5c8dcf6e7c2d15229eeaebdfe55c",
+            "repo": {
+              "id": 960225366,
+              "url": "https://api.github.com/repos/TensorBlock/awesome-mcp-servers",
+              "name": "awesome-mcp-servers"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-15T09:15:38Z",
+      "org": {
+        "id": 178539019,
+        "login": "TensorBlock",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/TensorBlock",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178539019?"
+      }
+    },
+    {
+      "id": "30179095117",
+      "type": "CreateEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1415828857,
+        "name": "Kyzenkms/solisk-pc-mcp",
+        "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp"
+      },
+      "payload": {
+        "ref": "feature/native-desktop-controls",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/feature/native-desktop-controls",
+        "master_branch": "main",
+        "description": "Open-source MCP server for your PC: local files and Git, a Windows control app, a cross-platform CLI, and an optional self-hosted relay.",
+        "pusher_type": "user"
+      },
+      "public": true,
+      "created_at": "2026-12-14T13:09:36Z"
+    },
+    {
+      "id": "30175215690",
+      "type": "CreateEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1496337438,
+        "name": "Kyzenkms/awesome-mcp-servers-tensorblock",
+        "url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock"
+      },
+      "payload": {
+        "ref": "add-solisk",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/add-solisk",
+        "master_branch": "main",
+        "description": "Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.",
+        "pusher_type": "user"
+      },
+      "public": true,
+      "created_at": "2026-12-14T13:01:13Z"
+    },
+    {
+      "id": "23395423345",
+      "type": "ReleaseEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1415828857,
+        "name": "Kyzenkms/solisk-pc-mcp",
+        "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp"
+      },
+      "payload": {
+        "action": "published",
+        "release": {
+          "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases/481669008",
+          "assets_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases/481669008/assets",
+          "upload_url": "https://uploads.github.com/repos/Kyzenkms/solisk-pc-mcp/releases/481669008/assets{?name,label}",
+          "html_url": "https://github.com/Kyzenkms/solisk-pc-mcp/releases/tag/desktop-preview.1",
+          "id": 481669008,
+          "author": {
+            "login": "Kyzenkms",
+            "id": 197451162,
+            "node_id": "U_kgDOC8Tdmg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Kyzenkms",
+            "html_url": "https://github.com/Kyzenkms",
+            "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+            "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+            "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+            "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+            "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "node_id": "RE_kwDOVGPVec4cta-Q",
+          "tag_name": "desktop-preview.1",
+          "target_commitish": "9cf3fef35362c1363945b0171327f07b26babb34",
+          "name": "Solisk Desktop Preview 1 - macOS and Linux window layouts and audio",
+          "draft": false,
+          "immutable": false,
+          "prerelease": true,
+          "created_at": "2026-12-14T13:12:38Z",
+          "updated_at": "2026-12-14T13:55:10Z",
+          "published_at": "2026-12-14T13:14:21Z",
+          "assets": [
+            {
+              "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases/assets/879766164",
+              "id": 879766164,
+              "node_id": "RA_kwDOVGPVec40cCqU",
+              "name": "SHA256SUMS.txt",
+              "label": "",
+              "uploader": {
+                "login": "Kyzenkms",
+                "id": 197451162,
+                "node_id": "U_kgDOC8Tdmg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/Kyzenkms",
+                "html_url": "https://github.com/Kyzenkms",
+                "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+                "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+                "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+                "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+                "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+                "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "content_type": "text/plain; charset=utf-8",
+              "state": "uploaded",
+              "size": 180,
+              "digest": "sha256:a3a8ff8590d2d83d2de7b3dac0a0e76adc7dcdcc3167d7fa0bf0ae8d3ea400ad",
+              "download_count": 2,
+              "created_at": "2026-12-14T13:14:19Z",
+              "updated_at": "2026-12-14T13:14:20Z",
+              "browser_download_url": "https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/SHA256SUMS.txt"
+            },
+            {
+              "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases/assets/879766160",
+              "id": 879766160,
+              "node_id": "RA_kwDOVGPVec40cCqQ",
+              "name": "solisk-1.0.5-desktop.1.tgz",
+              "label": "",
+              "uploader": {
+                "login": "Kyzenkms",
+                "id": 197451162,
+                "node_id": "U_kgDOC8Tdmg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/Kyzenkms",
+                "html_url": "https://github.com/Kyzenkms",
+                "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+                "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+                "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+                "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+                "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+                "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "content_type": "application/x-gtar",
+              "state": "uploaded",
+              "size": 398259,
+              "digest": "sha256:2c295fda734dcd645a8e508b0324441b55bac8fc6dc248df79f35bc0d979b691",
+              "download_count": 2,
+              "created_at": "2026-12-14T13:14:19Z",
+              "updated_at": "2026-12-14T13:14:20Z",
+              "browser_download_url": "https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/solisk-1.0.5-desktop.1.tgz"
+            },
+            {
+              "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases/assets/879933222",
+              "id": 879933222,
+              "node_id": "RA_kwDOVGPVec40crcm",
+              "name": "Solisk-Claude-Vertical.mp4",
+              "label": "",
+              "uploader": {
+                "login": "Kyzenkms",
+                "id": 197451162,
+                "node_id": "U_kgDOC8Tdmg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/Kyzenkms",
+                "html_url": "https://github.com/Kyzenkms",
+                "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+                "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+                "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+                "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+                "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+                "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "content_type": "video/mp4",
+              "state": "uploaded",
+              "size": 1363871,
+              "digest": "sha256:ba7f0f607af1226e9a8975140d23636fe6b8f21629edc0c94fd87ffa6f8be072",
+              "download_count": 0,
+              "created_at": "2026-12-14T13:55:06Z",
+              "updated_at": "2026-12-14T13:55:07Z",
+              "browser_download_url": "https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Claude-Vertical.mp4"
+            },
+            {
+              "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases/assets/879933218",
+              "id": 879933218,
+              "node_id": "RA_kwDOVGPVec40crci",
+              "name": "Solisk-Claude.mp4",
+              "label": "",
+              "uploader": {
+                "login": "Kyzenkms",
+                "id": 197451162,
+                "node_id": "U_kgDOC8Tdmg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/Kyzenkms",
+                "html_url": "https://github.com/Kyzenkms",
+                "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+                "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+                "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+                "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+                "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+                "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "content_type": "video/mp4",
+              "state": "uploaded",
+              "size": 1741569,
+              "digest": "sha256:72d140b17af9a038f02ef5baf26ea6466f8cb99221b9846809bb9c947e8d3c69",
+              "download_count": 0,
+              "created_at": "2026-12-14T13:55:06Z",
+              "updated_at": "2026-12-14T13:55:08Z",
+              "browser_download_url": "https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Claude.mp4"
+            },
+            {
+              "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases/assets/879766161",
+              "id": 879766161,
+              "node_id": "RA_kwDOVGPVec40cCqR",
+              "name": "Solisk-Desktop.mp4",
+              "label": "",
+              "uploader": {
+                "login": "Kyzenkms",
+                "id": 197451162,
+                "node_id": "U_kgDOC8Tdmg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/Kyzenkms",
+                "html_url": "https://github.com/Kyzenkms",
+                "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+                "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+                "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+                "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+                "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+                "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "content_type": "video/mp4",
+              "state": "uploaded",
+              "size": 308484,
+              "digest": "sha256:452daafab321db1074e7cdae5e92865c08ffc77169fdd7ee3fc3a63022210ae2",
+              "download_count": 1,
+              "created_at": "2026-12-14T13:14:19Z",
+              "updated_at": "2026-12-14T13:14:20Z",
+              "browser_download_url": "https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Desktop.mp4"
+            },
+            {
+              "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases/assets/879859673",
+              "id": 879859673,
+              "node_id": "RA_kwDOVGPVec40cZfZ",
+              "name": "Solisk-Launch.mp4",
+              "label": "",
+              "uploader": {
+                "login": "Kyzenkms",
+                "id": 197451162,
+                "node_id": "U_kgDOC8Tdmg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/Kyzenkms",
+                "html_url": "https://github.com/Kyzenkms",
+                "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+                "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+                "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+                "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+                "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+                "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "content_type": "video/mp4",
+              "state": "uploaded",
+              "size": 1224651,
+              "digest": "sha256:6e5b74eb07d11fe045870cb9c01f417d9b74695b5319f8da558221666a610fbf",
+              "download_count": 0,
+              "created_at": "2026-12-14T13:36:47Z",
+              "updated_at": "2026-12-14T13:36:48Z",
+              "browser_download_url": "https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Launch.mp4"
+            },
+            {
+              "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases/assets/879801592",
+              "id": 879801592,
+              "node_id": "RA_kwDOVGPVec40cLT4",
+              "name": "Solisk-Workflow.mp4",
+              "label": "",
+              "uploader": {
+                "login": "Kyzenkms",
+                "id": 197451162,
+                "node_id": "U_kgDOC8Tdmg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/Kyzenkms",
+                "html_url": "https://github.com/Kyzenkms",
+                "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+                "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+                "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+                "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+                "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+                "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "content_type": "video/mp4",
+              "state": "uploaded",
+              "size": 614090,
+              "digest": "sha256:bbe54090a997b6ab5d0eb571430af2579a3c7f87bd03ac4b49d09c2059d00947",
+              "download_count": 2,
+              "created_at": "2026-12-14T13:22:25Z",
+              "updated_at": "2026-12-14T13:22:25Z",
+              "browser_download_url": "https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Workflow.mp4"
+            }
+          ],
+          "tarball_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/tarball/desktop-preview.1",
+          "zipball_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/zipball/desktop-preview.1",
+          "body": "\ufeff## Watch Claude use Solisk on Windows\n\n[Watch widescreen](https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Claude.mp4) \u00b7 [Watch vertical](https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Claude-Vertical.mp4)\n\nThe demo starts in Claude Settings with Solisk MCP active. In a new chat Claude counts nine sample files on a Windows PC, saves Summary.txt and reads it back into the conversation. These are real connector calls, edited for time.\n\n### Earlier Windows demo\n\n[Watch Solisk connect AI to a Windows PC (24 seconds)](https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Launch.mp4)\n\nCodex used a local MCP SDK bridge to sort nine sample downloads, verify the folders and save a summary. A separate PowerShell check paused for local approval and timed out without running. The edit opens with an example prompt and uses captures of the Windows Solisk app and the native Explorer folder view. The Windows example illustrates the existing desktop experience.\n\n### New in the macOS and Linux preview\n\n[Watch the 13-second workflow demo](https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Workflow.mp4)\n\nWhere did a $1,200 shoot budget go? On Ubuntu X11, Solisk reads eight sample expenses, writes and verifies the report, then places the source and chart side by side. The scripted MCP client groups the costs in JavaScript. Two custom demo viewers display the files.\n\n[Window sizing test and measured dimensions](https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Desktop.mp4)\n\n### Try the CLI with Node 22.5 or later\n\nDownload the attached tarball and run these commands in a new folder.\n\n```sh\nnpm install --prefix . ./solisk-1.0.5-desktop.1.tgz\n./node_modules/.bin/solisk --list-tools\n```\n\nThe attached npm-compatible package is versioned 1.0.5-desktop.1 for this GitHub preview only. The stable npm release remains unchanged.\n\n### New tools\n\n- desktop_status checks the session, helpers, free RAM and disk space.\n- desktop_layout previews by default. Apply targets the currently active window.\n- desktop_audio_status and desktop_audio read and change the default output level and mute state.\n\n[Setup, scopes and examples](https://github.com/Kyzenkms/solisk-pc-mcp/tree/9cf3fef35362c1363945b0171327f07b26babb34#arrange-a-workspace-on-macos-or-linux)\n\nLinux window placement requires X11 and xdotool. Wayland is unsupported for positioning. Audio uses wpctl. macOS requires Accessibility and Automation permissions for window management. Only grant write scopes to trusted clients.\n\n[CI results](https://github.com/Kyzenkms/solisk-pc-mcp/actions/runs/49294107793) cover Windows regression, macOS and Ubuntu stdio, macOS script compilation and real X11 layout changes. Interactive macOS window changes and physical audio output have not been verified.\n\n\n\r\n",
+          "short_description_html": "<h2>Watch Claude use Solisk on Windows</h2>\n<p><a href=\"https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Claude.mp4\">Watch widescreen</a> \u00b7 <a href=\"https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Claude-Vertical.mp4\">Watch vertical</a></p>\n<p>The demo starts in Claude Settings with Solisk MCP active. In a new chat Claude counts nine sample files on a Windows PC, saves \u2026</p>",
+          "is_short_description_html_truncated": true
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-14T13:14:21Z"
+    },
+    {
+      "id": "23395317070",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1415828857,
+        "name": "Kyzenkms/solisk-pc-mcp",
+        "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp"
+      },
+      "payload": {
+        "action": "merged",
+        "number": 3,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/pulls/3",
+          "id": 5822053610,
+          "number": 3,
+          "head": {
+            "ref": "feature/native-desktop-controls",
+            "sha": "10feb935833c3f4ea4812d17d2c2e2b4baaa4d33",
+            "repo": {
+              "id": 1415828857,
+              "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp",
+              "name": "solisk-pc-mcp"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "88f9e78c9e00683636e38dbec4c97d2cd8d1ae44",
+            "repo": {
+              "id": 1415828857,
+              "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp",
+              "name": "solisk-pc-mcp"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-14T13:12:39Z"
+    },
+    {
+      "id": "23394914656",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1415828857,
+        "name": "Kyzenkms/solisk-pc-mcp",
+        "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 3,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/pulls/3",
+          "id": 5822053610,
+          "number": 3,
+          "head": {
+            "ref": "feature/native-desktop-controls",
+            "sha": "10feb935833c3f4ea4812d17d2c2e2b4baaa4d33",
+            "repo": {
+              "id": 1415828857,
+              "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp",
+              "name": "solisk-pc-mcp"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "88f9e78c9e00683636e38dbec4c97d2cd8d1ae44",
+            "repo": {
+              "id": 1415828857,
+              "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp",
+              "name": "solisk-pc-mcp"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-14T13:09:45Z"
+    },
+    {
+      "id": "23394030409",
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 960225366,
+        "name": "TensorBlock/awesome-mcp-servers",
+        "url": "https://api.github.com/repos/TensorBlock/awesome-mcp-servers"
+      },
+      "payload": {
+        "action": "opened",
+        "number": 9672,
+        "pull_request": {
+          "url": "https://api.github.com/repos/TensorBlock/awesome-mcp-servers/pulls/9672",
+          "id": 5821913035,
+          "number": 9672,
+          "head": {
+            "ref": "add-solisk",
+            "sha": "f51e27a8b6b98647624cb0c539bf918e47b5469a",
+            "repo": {
+              "id": 1496337438,
+              "url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock",
+              "name": "awesome-mcp-servers-tensorblock"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "740ee1b2f44c5c8dcf6e7c2d15229eeaebdfe55c",
+            "repo": {
+              "id": 960225366,
+              "url": "https://api.github.com/repos/TensorBlock/awesome-mcp-servers",
+              "name": "awesome-mcp-servers"
+            }
+          }
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-14T13:01:45Z",
+      "org": {
+        "id": 178539019,
+        "login": "TensorBlock",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/TensorBlock",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178539019?"
+      }
+    },
+    {
+      "id": "23393895763",
+      "type": "ForkEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 960225366,
+        "name": "TensorBlock/awesome-mcp-servers",
+        "url": "https://api.github.com/repos/TensorBlock/awesome-mcp-servers"
+      },
+      "payload": {
+        "action": "forked",
+        "forkee": {
+          "id": 1496337438,
+          "node_id": "R_kgDOWTBMHg",
+          "name": "awesome-mcp-servers-tensorblock",
+          "full_name": "Kyzenkms/awesome-mcp-servers-tensorblock",
+          "private": false,
+          "owner": {
+            "login": "Kyzenkms",
+            "id": 197451162,
+            "node_id": "U_kgDOC8Tdmg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Kyzenkms",
+            "html_url": "https://github.com/Kyzenkms",
+            "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+            "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+            "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+            "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+            "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "html_url": "https://github.com/Kyzenkms/awesome-mcp-servers-tensorblock",
+          "description": "Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.",
+          "fork": true,
+          "url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock",
+          "forks_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/forks",
+          "keys_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/keys{/key_id}",
+          "collaborators_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/collaborators{/collaborator}",
+          "teams_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/teams",
+          "hooks_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/hooks",
+          "issue_events_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/issues/events{/number}",
+          "events_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/events",
+          "assignees_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/assignees{/user}",
+          "branches_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/branches{/branch}",
+          "tags_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/tags",
+          "blobs_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/git/blobs{/sha}",
+          "git_tags_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/git/tags{/sha}",
+          "git_refs_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/git/refs{/sha}",
+          "trees_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/git/trees{/sha}",
+          "statuses_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/statuses/{sha}",
+          "languages_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/languages",
+          "stargazers_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/stargazers",
+          "contributors_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/contributors",
+          "subscribers_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/subscribers",
+          "subscription_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/subscription",
+          "commits_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/commits{/sha}",
+          "git_commits_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/git/commits{/sha}",
+          "comments_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/comments{/number}",
+          "issue_comment_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/issues/comments{/number}",
+          "contents_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/contents/{+path}",
+          "compare_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/compare/{base}...{head}",
+          "merges_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/merges",
+          "archive_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/{archive_format}{/ref}",
+          "downloads_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/downloads",
+          "issues_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/issues{/number}",
+          "pulls_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/pulls{/number}",
+          "milestones_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/milestones{/number}",
+          "notifications_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/notifications{?since,all,participating}",
+          "labels_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/labels{/name}",
+          "releases_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/releases{/id}",
+          "deployments_url": "https://api.github.com/repos/Kyzenkms/awesome-mcp-servers-tensorblock/deployments",
+          "created_at": "2026-12-14T13:00:25Z",
+          "updated_at": "2026-12-14T13:00:26Z",
+          "pushed_at": "2026-12-14T13:01:14Z",
+          "git_url": "git://github.com/Kyzenkms/awesome-mcp-servers-tensorblock.git",
+          "ssh_url": "git@github.com:Kyzenkms/awesome-mcp-servers-tensorblock.git",
+          "clone_url": "https://github.com/Kyzenkms/awesome-mcp-servers-tensorblock.git",
+          "svn_url": "https://github.com/Kyzenkms/awesome-mcp-servers-tensorblock",
+          "homepage": "https://www.tensorblock.co/mcp",
+          "size": 28342,
+          "stargazers_count": 0,
+          "watchers_count": 0,
+          "language": null,
+          "has_issues": false,
+          "has_projects": true,
+          "has_downloads": false,
+          "has_wiki": false,
+          "has_pages": false,
+          "has_discussions": false,
+          "forks_count": 0,
+          "mirror_url": null,
+          "archived": false,
+          "disabled": false,
+          "open_issues_count": 0,
+          "license": {
+            "key": "mit",
+            "name": "MIT License",
+            "spdx_id": "MIT",
+            "url": "https://api.github.com/licenses/mit",
+            "node_id": "MDc6TGljZW5zZTEz"
+          },
+          "allow_forking": true,
+          "is_template": false,
+          "web_commit_signoff_required": false,
+          "has_pull_requests": true,
+          "pull_request_creation_policy": "all",
+          "topics": [],
+          "visibility": "public",
+          "forks": 0,
+          "open_issues": 0,
+          "watchers": 0,
+          "default_branch": "main"
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-14T13:00:25Z",
+      "org": {
+        "id": 178539019,
+        "login": "TensorBlock",
+        "gravatar_id": "",
+        "url": "https://api.github.com/orgs/TensorBlock",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178539019?"
+      }
+    },
     {
       "id": "29991861427",
       "type": "PushEvent",
@@ -1597,7 +2306,7 @@
               "state": "uploaded",
               "size": 125581375,
               "digest": "sha256:d39e55650ab756331a4afb49e6196e7ceeb5cc6d931ec922bab10f7fc4bd6ea4",
-              "download_count": 0,
+              "download_count": 1,
               "created_at": "2026-12-09T16:41:03Z",
               "updated_at": "2026-12-09T16:41:38Z",
               "browser_download_url": "https://github.com/Kyzenkms/kakumei-streaming/releases/download/v2.0.0/Kakumei-Setup-2.0.0.exe"
@@ -1670,12 +2379,7 @@
         "push_id": 53266697968,
         "ref": "refs/heads/main",
         "head": "540e14ae18f538bb9549d522093fc5a54b3434a2",
-        "before": "4c25e36b3ef32f4de612bb8f905f0ca906f1c02b",
-        "commits": [
-          {
-            "message": "Add Solisk landing page files (site/)"
-          }
-        ]
+        "before": "4c25e36b3ef32f4de612bb8f905f0ca906f1c02b"
       },
       "public": true,
       "created_at": "2026-12-05T09:42:13Z"
@@ -1701,12 +2405,7 @@
         "push_id": 53266675856,
         "ref": "refs/heads/main",
         "head": "4c25e36b3ef32f4de612bb8f905f0ca906f1c02b",
-        "before": "e1ea273fbe4232bb58c6b869efa70e6e17329c78",
-        "commits": [
-          {
-            "message": "Add Solisk landing page (site/)"
-          }
-        ]
+        "before": "e1ea273fbe4232bb58c6b869efa70e6e17329c78"
       },
       "public": true,
       "created_at": "2026-12-05T09:41:56Z"
@@ -1732,12 +2431,7 @@
         "push_id": 53006851829,
         "ref": "refs/heads/main",
         "head": "57a8d89893adc35e5ed2590f902b3f4484ea9ca4",
-        "before": "c4f585591b3afe31ea1a9515382b6f18be742815",
-        "commits": [
-          {
-            "message": "docs: redesign README layout and clean up navigation"
-          }
-        ]
+        "before": "c4f585591b3afe31ea1a9515382b6f18be742815"
       },
       "public": true,
       "created_at": "2026-12-03T16:09:52Z"
@@ -1763,12 +2457,7 @@
         "push_id": 53010790675,
         "ref": "refs/heads/main",
         "head": "1c40159b565367138b97e64844787cf6f0b02a91",
-        "before": "2b0adf6cfbf91e6c99123882945984f623135ca8",
-        "commits": [
-          {
-            "message": "design: anti-slop obsidian editorial README with monolith artwork and real product assets"
-          }
-        ]
+        "before": "2b0adf6cfbf91e6c99123882945984f623135ca8"
       },
       "public": true,
       "created_at": "2026-12-03T16:38:32Z"
@@ -3053,78 +3742,6 @@
       },
       "public": true,
       "created_at": "2026-11-28T05:15:27Z"
-    },
-    {
-      "id": "28527079229",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52205641797,
-        "ref": "refs/heads/main",
-        "head": "53d995a85e965a65bc486b7b7974dc9cb7ea2f1a",
-        "before": "b509d7c626b8de5acf5e362e661348eb01737aa1"
-      },
-      "public": true,
-      "created_at": "2026-11-28T04:54:49Z"
-    },
-    {
-      "id": "28519585468",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52198500190,
-        "ref": "refs/heads/main",
-        "head": "1b75ae8f7feab27ba7cce17e53d5a71fbba1a1ee",
-        "before": "c7a03f2551db78987f294d8027c9a9f4f536f20e"
-      },
-      "public": true,
-      "created_at": "2026-11-28T03:08:40Z"
-    },
-    {
-      "id": "21510343579",
-      "type": "PublicEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {},
-      "public": true,
-      "created_at": "2026-05-05T04:55:29Z"
     }
   ],
   "solisk_npm_30d": 320
