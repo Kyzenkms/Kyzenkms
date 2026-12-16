@@ -22,7 +22,7 @@
         <img src="./assets/brands/solisk-logo.png" width="44" alt="Solisk mark" />
       </a>
       <p><strong>Give trusted AI clients approval-gated control of your PC.</strong></p>
-      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>320</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
+      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>354</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
       <p>
         <a href="https://solisk.org">solisk.org</a> &nbsp;/&nbsp;
         <a href="https://github.com/Kyzenkms/solisk-pc-mcp">Source</a> &nbsp;/&nbsp;
@@ -96,11 +96,11 @@
 <!-- SIGNAL:START -->
 | UTC | Activity | Repository | Detail |
 | :--- | :--- | :--- | :--- |
+| `2026-12-14 13:11` | Push | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | Document session requirements, compile native scripts on macOS and keep… |
+| `2026-12-15 14:14` | Fork | [`freefall`](https://github.com/walidboulanouar/freefall) | freefall |
+| `2026-12-14 13:01` | Push | [`awesome-mcp-servers-tensorblock`](https://github.com/Kyzenkms/awesome-mcp-servers-tensorblock) | Add Solisk PC Control MCP to Operating System & Command Line |
+| `2026-12-14 13:12` | Push | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | Add macOS and Linux desktop controls with layout previews and audio rea… |
 | `2026-12-15 09:15` | PR | [`awesome-mcp-servers`](https://github.com/TensorBlock/awesome-mcp-servers) | merged: pull request |
-| `2026-12-14 13:09` | Create | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | Created branch feature/native-desktop-controls |
-| `2026-12-14 13:01` | Create | [`awesome-mcp-servers-tensorblock`](https://github.com/Kyzenkms/awesome-mcp-servers-tensorblock) | Created branch add-solisk |
-| `2026-12-14 13:14` | Release | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | Published desktop-preview.1 |
-| `2026-12-14 13:12` | PR | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | merged: pull request |
 <!-- SIGNAL:END -->
 
 <br />
