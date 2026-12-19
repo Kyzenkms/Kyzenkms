@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 11:18 UTC",
+  "generated_at": "2026-12-19 16:21 UTC",
   "user": {
     "login": "Kyzenkms",
     "id": 197451162,
@@ -105,13 +105,13 @@
       "deployments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/deployments",
       "created_at": "2026-10-20T05:46:32Z",
       "updated_at": "2026-10-20T05:46:40Z",
-      "pushed_at": "2026-12-19T03:24:09Z",
+      "pushed_at": "2026-12-19T11:18:14Z",
       "git_url": "git://github.com/Kyzenkms/Kyzenkms.git",
       "ssh_url": "git@github.com:Kyzenkms/Kyzenkms.git",
       "clone_url": "https://github.com/Kyzenkms/Kyzenkms.git",
       "svn_url": "https://github.com/Kyzenkms/Kyzenkms",
       "homepage": null,
-      "size": 410,
+      "size": 434,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": null,
@@ -1723,7 +1723,7 @@
               "state": "uploaded",
               "size": 1363871,
               "digest": "sha256:ba7f0f607af1226e9a8975140d23636fe6b8f21629edc0c94fd87ffa6f8be072",
-              "download_count": 0,
+              "download_count": 2,
               "created_at": "2026-12-14T13:55:06Z",
               "updated_at": "2026-12-14T13:55:07Z",
               "browser_download_url": "https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Claude-Vertical.mp4"
@@ -1759,7 +1759,7 @@
               "state": "uploaded",
               "size": 1741569,
               "digest": "sha256:72d140b17af9a038f02ef5baf26ea6466f8cb99221b9846809bb9c947e8d3c69",
-              "download_count": 0,
+              "download_count": 1,
               "created_at": "2026-12-14T13:55:06Z",
               "updated_at": "2026-12-14T13:55:08Z",
               "browser_download_url": "https://github.com/Kyzenkms/solisk-pc-mcp/releases/download/desktop-preview.1/Solisk-Claude.mp4"
