@@ -96,11 +96,11 @@
 <!-- SIGNAL:START -->
 | UTC | Activity | Repository | Detail |
 | :--- | :--- | :--- | :--- |
+| `2026-12-20 17:22` | Release | [`chronovm`](https://github.com/Kyzenkms/chronovm) | Published v1.0.0 |
 | `2026-12-20 10:14` | Public | [`chronovm`](https://github.com/Kyzenkms/chronovm) | chronovm |
 | `2026-12-20 10:15` | Release | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | Published v1.4.3 |
 | `2026-12-14 13:11` | Push | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | Document session requirements, compile native scripts on macOS and keep… |
 | `2026-12-15 14:14` | Fork | [`freefall`](https://github.com/walidboulanouar/freefall) | freefall |
-| `2026-12-14 13:01` | Push | [`awesome-mcp-servers-tensorblock`](https://github.com/Kyzenkms/awesome-mcp-servers-tensorblock) | Add Solisk PC Control MCP to Operating System & Command Line |
 <!-- SIGNAL:END -->
 
 <br />
