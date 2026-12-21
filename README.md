@@ -22,7 +22,7 @@
         <img src="./assets/brands/solisk-logo.png" width="44" alt="Solisk mark" />
       </a>
       <p><strong>Give trusted AI clients approval-gated control of your PC.</strong></p>
-      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>379</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
+      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>370</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
       <p>
         <a href="https://solisk.org">solisk.org</a> &nbsp;/&nbsp;
         <a href="https://github.com/Kyzenkms/solisk-pc-mcp">Source</a> &nbsp;/&nbsp;
@@ -96,11 +96,11 @@
 <!-- SIGNAL:START -->
 | UTC | Activity | Repository | Detail |
 | :--- | :--- | :--- | :--- |
+| `2026-12-20 10:14` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | chore(release): publish v1.4.3 |
 | `2026-12-20 17:22` | Release | [`chronovm`](https://github.com/Kyzenkms/chronovm) | Published v1.0.0 |
 | `2026-12-20 10:14` | Public | [`chronovm`](https://github.com/Kyzenkms/chronovm) | chronovm |
 | `2026-12-20 10:15` | Release | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | Published v1.4.3 |
 | `2026-12-14 13:11` | Push | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | Document session requirements, compile native scripts on macOS and keep… |
-| `2026-12-15 14:14` | Fork | [`freefall`](https://github.com/walidboulanouar/freefall) | freefall |
 <!-- SIGNAL:END -->
 
 <br />
