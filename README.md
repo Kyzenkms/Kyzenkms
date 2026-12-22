@@ -96,11 +96,11 @@
 <!-- SIGNAL:START -->
 | UTC | Activity | Repository | Detail |
 | :--- | :--- | :--- | :--- |
+| `2026-12-21 04:40` | Push | [`chronovm`](https://github.com/Kyzenkms/chronovm) | Remove obsolete Sprint planning templates and the stale agent prompt |
+| `2026-12-21 04:33` | Push | [`chronovm`](https://github.com/Kyzenkms/chronovm) | Retire build-f3d867c after its verified merge into main |
 | `2026-12-20 17:16` | Push | [`chronovm`](https://github.com/Kyzenkms/chronovm) | v6: enforce end-to-end lineage verification across state, step, explore… |
 | `2026-12-20 17:22` | Push | [`chronovm`](https://github.com/Kyzenkms/chronovm) | docs: label as ChronoVM initial release |
 | `2026-12-20 09:12` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | fix(queue): fix guest song requests, attribution, and ack feedback |
-| `2026-12-20 10:14` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | chore(release): publish v1.4.3 |
-| `2026-12-20 17:22` | Release | [`chronovm`](https://github.com/Kyzenkms/chronovm) | Published v1.0.0 |
 <!-- SIGNAL:END -->
 
 <br />

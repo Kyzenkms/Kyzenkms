@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 13:17 UTC",
+  "generated_at": "2026-12-22 22:40 UTC",
   "user": {
     "login": "Kyzenkms",
     "id": 197451162,
@@ -36,6 +36,134 @@
     "updated_at": "2026-12-11T17:07:00Z"
   },
   "repos": [
+    {
+      "id": 1415828857,
+      "node_id": "R_kgDOVGPVeQ",
+      "name": "solisk-pc-mcp",
+      "full_name": "Kyzenkms/solisk-pc-mcp",
+      "private": false,
+      "owner": {
+        "login": "Kyzenkms",
+        "id": 197451162,
+        "node_id": "U_kgDOC8Tdmg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "html_url": "https://github.com/Kyzenkms",
+        "followers_url": "https://api.github.com/users/Kyzenkms/followers",
+        "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
+        "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
+        "repos_url": "https://api.github.com/users/Kyzenkms/repos",
+        "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/Kyzenkms/solisk-pc-mcp",
+      "description": "Open-source MCP server for your PC: local files and Git, a Windows control app, a cross-platform CLI, and an optional self-hosted relay.",
+      "fork": false,
+      "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp",
+      "forks_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/forks",
+      "keys_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/teams",
+      "hooks_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/hooks",
+      "issue_events_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/events",
+      "assignees_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/tags",
+      "blobs_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/languages",
+      "stargazers_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/stargazers",
+      "contributors_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/contributors",
+      "subscribers_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/subscribers",
+      "subscription_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/subscription",
+      "commits_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/merges",
+      "archive_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/downloads",
+      "issues_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/labels{/name}",
+      "releases_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/deployments",
+      "created_at": "2026-10-12T16:04:01Z",
+      "updated_at": "2026-12-08T15:14:44Z",
+      "pushed_at": "2026-12-22T16:22:03Z",
+      "git_url": "git://github.com/Kyzenkms/solisk-pc-mcp.git",
+      "ssh_url": "git@github.com:Kyzenkms/solisk-pc-mcp.git",
+      "clone_url": "https://github.com/Kyzenkms/solisk-pc-mcp.git",
+      "svn_url": "https://github.com/Kyzenkms/solisk-pc-mcp",
+      "homepage": "https://solisk.org",
+      "size": 8043,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "JavaScript",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 1,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "automation",
+        "chatgpt",
+        "claude",
+        "cli",
+        "desktop-automation",
+        "mcp",
+        "model-context-protocol",
+        "remote-control",
+        "windows"
+      ],
+      "visibility": "public",
+      "forks": 1,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
     {
       "id": 1426560764,
       "node_id": "R_kgDOVQeW_A",
@@ -105,13 +233,13 @@
       "deployments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/deployments",
       "created_at": "2026-10-20T05:46:32Z",
       "updated_at": "2026-10-20T05:46:40Z",
-      "pushed_at": "2026-12-22T05:31:19Z",
+      "pushed_at": "2026-12-22T13:17:01Z",
       "git_url": "git://github.com/Kyzenkms/Kyzenkms.git",
       "ssh_url": "git@github.com:Kyzenkms/Kyzenkms.git",
       "clone_url": "https://github.com/Kyzenkms/Kyzenkms.git",
       "svn_url": "https://github.com/Kyzenkms/Kyzenkms",
       "homepage": null,
-      "size": 494,
+      "size": 516,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": null,
@@ -498,134 +626,6 @@
       "forks": 3,
       "open_issues": 0,
       "watchers": 36,
-      "default_branch": "main",
-      "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
-      }
-    },
-    {
-      "id": 1415828857,
-      "node_id": "R_kgDOVGPVeQ",
-      "name": "solisk-pc-mcp",
-      "full_name": "Kyzenkms/solisk-pc-mcp",
-      "private": false,
-      "owner": {
-        "login": "Kyzenkms",
-        "id": 197451162,
-        "node_id": "U_kgDOC8Tdmg",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "html_url": "https://github.com/Kyzenkms",
-        "followers_url": "https://api.github.com/users/Kyzenkms/followers",
-        "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
-        "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
-        "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
-        "repos_url": "https://api.github.com/users/Kyzenkms/repos",
-        "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
-        "type": "User",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "html_url": "https://github.com/Kyzenkms/solisk-pc-mcp",
-      "description": "Open-source MCP server for your PC: local files and Git, a Windows control app, a cross-platform CLI, and an optional self-hosted relay.",
-      "fork": false,
-      "url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp",
-      "forks_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/forks",
-      "keys_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/keys{/key_id}",
-      "collaborators_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/collaborators{/collaborator}",
-      "teams_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/teams",
-      "hooks_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/hooks",
-      "issue_events_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/issues/events{/number}",
-      "events_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/events",
-      "assignees_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/assignees{/user}",
-      "branches_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/branches{/branch}",
-      "tags_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/tags",
-      "blobs_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/git/blobs{/sha}",
-      "git_tags_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/git/tags{/sha}",
-      "git_refs_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/git/refs{/sha}",
-      "trees_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/git/trees{/sha}",
-      "statuses_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/statuses/{sha}",
-      "languages_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/languages",
-      "stargazers_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/stargazers",
-      "contributors_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/contributors",
-      "subscribers_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/subscribers",
-      "subscription_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/subscription",
-      "commits_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/commits{/sha}",
-      "git_commits_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/git/commits{/sha}",
-      "comments_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/comments{/number}",
-      "issue_comment_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/issues/comments{/number}",
-      "contents_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/contents/{+path}",
-      "compare_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/compare/{base}...{head}",
-      "merges_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/merges",
-      "archive_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/{archive_format}{/ref}",
-      "downloads_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/downloads",
-      "issues_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/issues{/number}",
-      "pulls_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/pulls{/number}",
-      "milestones_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/milestones{/number}",
-      "notifications_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/notifications{?since,all,participating}",
-      "labels_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/labels{/name}",
-      "releases_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/releases{/id}",
-      "deployments_url": "https://api.github.com/repos/Kyzenkms/solisk-pc-mcp/deployments",
-      "created_at": "2026-10-12T16:04:01Z",
-      "updated_at": "2026-12-08T15:14:44Z",
-      "pushed_at": "2026-12-14T13:14:20Z",
-      "git_url": "git://github.com/Kyzenkms/solisk-pc-mcp.git",
-      "ssh_url": "git@github.com:Kyzenkms/solisk-pc-mcp.git",
-      "clone_url": "https://github.com/Kyzenkms/solisk-pc-mcp.git",
-      "svn_url": "https://github.com/Kyzenkms/solisk-pc-mcp",
-      "homepage": "https://solisk.org",
-      "size": 8033,
-      "stargazers_count": 0,
-      "watchers_count": 0,
-      "language": "JavaScript",
-      "has_issues": true,
-      "has_projects": true,
-      "has_downloads": false,
-      "has_wiki": true,
-      "has_pages": false,
-      "has_discussions": false,
-      "forks_count": 1,
-      "mirror_url": null,
-      "archived": false,
-      "disabled": false,
-      "open_issues_count": 1,
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit",
-        "node_id": "MDc6TGljZW5zZTEz"
-      },
-      "allow_forking": true,
-      "is_template": false,
-      "web_commit_signoff_required": false,
-      "has_pull_requests": true,
-      "pull_request_creation_policy": "all",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "automation",
-        "chatgpt",
-        "claude",
-        "cli",
-        "desktop-automation",
-        "mcp",
-        "model-context-protocol",
-        "remote-control",
-        "windows"
-      ],
-      "visibility": "public",
-      "forks": 1,
-      "open_issues": 1,
-      "watchers": 0,
       "default_branch": "main",
       "permissions": {
         "admin": false,
@@ -1330,19 +1330,81 @@
     }
   ],
   "lang_bytes": {
-    "Python": 1130088,
-    "HTML": 350940,
-    "TypeScript": 326222,
-    "CSS": 280517,
     "JavaScript": 1979290,
-    "PowerShell": 12224,
+    "HTML": 350940,
+    "CSS": 280517,
     "Shell": 34664,
+    "PowerShell": 12224,
     "C#": 3040,
     "Dockerfile": 2783,
+    "Python": 1130088,
+    "TypeScript": 326222,
     "Batchfile": 1354,
     "Makefile": 826
   },
   "events": [
+    {
+      "id": "30968701308",
+      "type": "PushEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1504224565,
+        "name": "Kyzenkms/chronovm",
+        "url": "https://api.github.com/repos/Kyzenkms/chronovm"
+      },
+      "payload": {
+        "repository_id": 1504224565,
+        "push_id": 55709274710,
+        "ref": "refs/heads/main",
+        "head": "2c84f203c31beb2dfa2fa52fb8a4d61530fb5edb",
+        "before": "3d762af3c9e7c80d9b32c333e900e5cb9134d91e",
+        "commits": [
+          {
+            "message": "Remove obsolete Sprint planning templates and the stale agent prompt"
+          }
+        ]
+      },
+      "public": true,
+      "created_at": "2026-12-21T04:40:51Z"
+    },
+    {
+      "id": "30968221014",
+      "type": "PushEvent",
+      "actor": {
+        "id": 197451162,
+        "login": "Kyzenkms",
+        "display_login": "Kyzenkms",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Kyzenkms",
+        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
+      },
+      "repo": {
+        "id": 1504224565,
+        "name": "Kyzenkms/chronovm",
+        "url": "https://api.github.com/repos/Kyzenkms/chronovm"
+      },
+      "payload": {
+        "repository_id": 1504224565,
+        "push_id": 55708625603,
+        "ref": "refs/heads/build-f3d867c",
+        "head": "a6d0bea59c72353d72ab05eef75faaced0da798b",
+        "before": "4473ca09038c5f9c71807c36f07d5bb288026f52",
+        "commits": [
+          {
+            "message": "Retire build-f3d867c after its verified merge into main"
+          }
+        ]
+      },
+      "public": true,
+      "created_at": "2026-12-21T04:33:56Z"
+    },
     {
       "id": "30921012156",
       "type": "PushEvent",
@@ -1677,12 +1739,7 @@
         "push_id": 54645096482,
         "ref": "refs/heads/feature/native-desktop-controls",
         "head": "10feb935833c3f4ea4812d17d2c2e2b4baaa4d33",
-        "before": "e22d2cfcd9716dfd2553f26de8f029f0fb89beaf",
-        "commits": [
-          {
-            "message": "Document session requirements, compile native scripts on macOS and keep CI display tests recording-free"
-          }
-        ]
+        "before": "e22d2cfcd9716dfd2553f26de8f029f0fb89beaf"
       },
       "public": true,
       "created_at": "2026-12-14T13:11:27Z"
@@ -1839,12 +1896,7 @@
         "push_id": 54643639842,
         "ref": "refs/heads/add-solisk",
         "head": "f51e27a8b6b98647624cb0c539bf918e47b5469a",
-        "before": "740ee1b2f44c5c8dcf6e7c2d15229eeaebdfe55c",
-        "commits": [
-          {
-            "message": "Add Solisk PC Control MCP to Operating System & Command Line"
-          }
-        ]
+        "before": "740ee1b2f44c5c8dcf6e7c2d15229eeaebdfe55c"
       },
       "public": true,
       "created_at": "2026-12-14T13:01:15Z"
@@ -4047,58 +4099,6 @@
       },
       "public": true,
       "created_at": "2026-11-28T04:45:29Z"
-    },
-    {
-      "id": "28686442245",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52205016036,
-        "ref": "refs/heads/main",
-        "head": "f699898219bd662ec13f716d813b7c1b26cddf70",
-        "before": "f6ea87b6240785fdaefcae1a50b38e1e138a6f4b"
-      },
-      "public": true,
-      "created_at": "2026-11-28T04:45:19Z"
-    },
-    {
-      "id": "28670413584",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52143562513,
-        "ref": "refs/heads/main",
-        "head": "ab3fd20e68fb7207d65cae6b3c8f4bab354936c4",
-        "before": "66d091b4e08851af8b0be952bff1eb46a40aee87"
-      },
-      "public": true,
-      "created_at": "2026-11-27T16:34:14Z"
     }
   ],
   "solisk_npm_30d": 365
