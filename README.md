@@ -22,7 +22,7 @@
         <img src="./assets/brands/solisk-logo.png" width="44" alt="Solisk mark" />
       </a>
       <p><strong>Give trusted AI clients approval-gated control of your PC.</strong></p>
-      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>365</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
+      <p>97 tools spanning files, processes, shell execution, GUI input, clipboard, and audio where every sensitive action blocks for explicit approval. Ships as a cross-platform CLI, a Windows desktop control room, and a self-hostable cloud relay listed in the official MCP Registry as <code>io.github.Kyzenkms/solisk-pc-mcp</code> — <!-- NPM_SOLISK:START --><strong>361</strong> installs in the last 30 days<!-- NPM_SOLISK:END -->.</p>
       <p>
         <a href="https://solisk.org">solisk.org</a> &nbsp;/&nbsp;
         <a href="https://github.com/Kyzenkms/solisk-pc-mcp">Source</a> &nbsp;/&nbsp;
@@ -96,11 +96,11 @@
 <!-- SIGNAL:START -->
 | UTC | Activity | Repository | Detail |
 | :--- | :--- | :--- | :--- |
+| `2026-12-22 16:22` | Push | [`solisk-pc-mcp`](https://github.com/Kyzenkms/solisk-pc-mcp) | docs: add TensorBlock MCP Index badge (#4) |
 | `2026-12-21 04:40` | Push | [`chronovm`](https://github.com/Kyzenkms/chronovm) | Remove obsolete Sprint planning templates and the stale agent prompt |
 | `2026-12-21 04:33` | Push | [`chronovm`](https://github.com/Kyzenkms/chronovm) | Retire build-f3d867c after its verified merge into main |
 | `2026-12-20 17:16` | Push | [`chronovm`](https://github.com/Kyzenkms/chronovm) | v6: enforce end-to-end lineage verification across state, step, explore… |
 | `2026-12-20 17:22` | Push | [`chronovm`](https://github.com/Kyzenkms/chronovm) | docs: label as ChronoVM initial release |
-| `2026-12-20 09:12` | Push | [`spicetify-jam`](https://github.com/Kyzenkms/spicetify-jam) | fix(queue): fix guest song requests, attribution, and ack feedback |
 <!-- SIGNAL:END -->
 
 <br />
