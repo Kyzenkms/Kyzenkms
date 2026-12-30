@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 13:29 UTC",
+  "generated_at": "2026-12-30 23:09 UTC",
   "user": {
     "login": "Kyzenkms",
     "id": 197451162,
@@ -105,13 +105,13 @@
       "deployments_url": "https://api.github.com/repos/Kyzenkms/Kyzenkms/deployments",
       "created_at": "2026-10-20T05:46:32Z",
       "updated_at": "2026-10-20T05:46:40Z",
-      "pushed_at": "2026-12-30T04:26:29Z",
+      "pushed_at": "2026-12-30T13:29:05Z",
       "git_url": "git://github.com/Kyzenkms/Kyzenkms.git",
       "ssh_url": "git@github.com:Kyzenkms/Kyzenkms.git",
       "clone_url": "https://github.com/Kyzenkms/Kyzenkms.git",
       "svn_url": "https://github.com/Kyzenkms/Kyzenkms",
       "homepage": null,
-      "size": 416,
+      "size": 440,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": null,
@@ -473,7 +473,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 7,
+      "open_issues_count": 8,
       "license": {
         "key": "mit",
         "name": "MIT License",
@@ -501,7 +501,7 @@
       ],
       "visibility": "public",
       "forks": 2,
-      "open_issues": 7,
+      "open_issues": 8,
       "watchers": 5,
       "default_branch": "main",
       "permissions": {
@@ -580,7 +580,7 @@
       "releases_url": "https://api.github.com/repos/Kyzenkms/spicetify-jam/releases{/id}",
       "deployments_url": "https://api.github.com/repos/Kyzenkms/spicetify-jam/deployments",
       "created_at": "2026-04-14T07:31:19Z",
-      "updated_at": "2026-12-25T11:52:56Z",
+      "updated_at": "2026-12-30T21:33:45Z",
       "pushed_at": "2026-12-20T10:14:39Z",
       "git_url": "git://github.com/Kyzenkms/spicetify-jam.git",
       "ssh_url": "git@github.com:Kyzenkms/spicetify-jam.git",
@@ -588,8 +588,8 @@
       "svn_url": "https://github.com/Kyzenkms/spicetify-jam",
       "homepage": "",
       "size": 1538,
-      "stargazers_count": 37,
-      "watchers_count": 37,
+      "stargazers_count": 38,
+      "watchers_count": 38,
       "language": "TypeScript",
       "has_issues": true,
       "has_projects": true,
@@ -625,7 +625,7 @@
       "visibility": "public",
       "forks": 3,
       "open_issues": 0,
-      "watchers": 37,
+      "watchers": 38,
       "default_branch": "main",
       "permissions": {
         "admin": false,
@@ -3052,7 +3052,7 @@
               "state": "uploaded",
               "size": 122523649,
               "digest": "sha256:c1d887a44e45628ef48331ba6c95ab88d08d85e89857bb161ad7282c485a2534",
-              "download_count": 10,
+              "download_count": 12,
               "created_at": "2026-12-09T16:41:02Z",
               "updated_at": "2026-12-09T16:41:50Z",
               "browser_download_url": "https://github.com/Kyzenkms/kakumei-streaming/releases/download/v2.0.0/kakumei-v2.0.0.apk"
@@ -3539,566 +3539,6 @@
       },
       "public": true,
       "created_at": "2026-11-29T15:11:41Z"
-    },
-    {
-      "id": "28739100193",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52207071871,
-        "ref": "refs/heads/main",
-        "head": "a0551bf76adf9d71767b6fc6f3b98f91193d2135",
-        "before": "7e3f4da099f00e6815b11edf219b4d89e6ff1900"
-      },
-      "public": true,
-      "created_at": "2026-11-28T05:15:40Z"
-    },
-    {
-      "id": "28739078247",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52207047709,
-        "ref": "refs/heads/main",
-        "head": "9fda7e25f8e4f9fab42067e5806eb9885f535664",
-        "before": "8029f0b1ac2e4c7f8003df14ddca468ce5fc2bb9"
-      },
-      "public": true,
-      "created_at": "2026-11-28T05:15:19Z"
-    },
-    {
-      "id": "28735631997",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1475305510,
-        "name": "Kyzenkms/studypilot",
-        "url": "https://api.github.com/repos/Kyzenkms/studypilot"
-      },
-      "payload": {
-        "repository_id": 1475305510,
-        "push_id": 52351556653,
-        "ref": "refs/heads/main",
-        "head": "fe60be5059a7ec46cc48885c8752c680337f9a63",
-        "before": "9c2308949a7423448c7a9c1ff1b16b91d925b5f6"
-      },
-      "public": true,
-      "created_at": "2026-11-29T13:25:47Z"
-    },
-    {
-      "id": "28730292526",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52198511291,
-        "ref": "refs/heads/main",
-        "head": "dd3eff01e02237d668474acc2e577d34d2d8c344",
-        "before": "f33ff3e17ea9e3cd576c094fcd36de31097c0585"
-      },
-      "public": true,
-      "created_at": "2026-11-28T03:08:50Z"
-    },
-    {
-      "id": "28730286557",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52198505968,
-        "ref": "refs/heads/main",
-        "head": "51d0d3a7acb19882071f2b8aa851bbaf5bc1f5ae",
-        "before": "3e43cd2f26466ca634162f6df2e653da9a2dffff"
-      },
-      "public": true,
-      "created_at": "2026-11-28T03:08:45Z"
-    },
-    {
-      "id": "28730281492",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52198501856,
-        "ref": "refs/heads/main",
-        "head": "664d360cceb727cd1511f47ace0a24658b8e1935",
-        "before": "1b75ae8f7feab27ba7cce17e53d5a71fbba1a1ee"
-      },
-      "public": true,
-      "created_at": "2026-11-28T03:08:41Z"
-    },
-    {
-      "id": "28729379792",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52207054178,
-        "ref": "refs/heads/main",
-        "head": "532e987a6930b50ee98110cdef6c54e6fac31b2e",
-        "before": "fc5dd4a084423e0624ca43a8c94971a79b01d496"
-      },
-      "public": true,
-      "created_at": "2026-11-28T05:15:25Z"
-    },
-    {
-      "id": "28727758543",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52205034571,
-        "ref": "refs/heads/main",
-        "head": "08b7bdaab9738ebe0db53a151e4e6356c489b77b",
-        "before": "28848078e60c325f12f90dce704c7ff406bb7bcd"
-      },
-      "public": true,
-      "created_at": "2026-11-28T04:45:35Z"
-    },
-    {
-      "id": "28727748793",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52205022109,
-        "ref": "refs/heads/main",
-        "head": "6bf189fbec37a3d6a94327c68d89974d2148e7e0",
-        "before": "0209e7a6a4110d3319453eabe96ed14d1c12d1a9"
-      },
-      "public": true,
-      "created_at": "2026-11-28T04:45:24Z"
-    },
-    {
-      "id": "28724828559",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1475305510,
-        "name": "Kyzenkms/studypilot",
-        "url": "https://api.github.com/repos/Kyzenkms/studypilot"
-      },
-      "payload": {
-        "repository_id": 1475305510,
-        "push_id": 52342023720,
-        "ref": "refs/heads/main",
-        "head": "14e72a48bba246ac9b75b67d61b9cdfd1d30470f",
-        "before": "0fee55f0f7300aa38143aa12f1bd6ae0f39cf5b4"
-      },
-      "public": true,
-      "created_at": "2026-11-29T11:26:36Z"
-    },
-    {
-      "id": "28715067050",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52207069846,
-        "ref": "refs/heads/main",
-        "head": "7e3f4da099f00e6815b11edf219b4d89e6ff1900",
-        "before": "d3a2565c452ca0cb88b1e49f879a21bea8f151c6"
-      },
-      "public": true,
-      "created_at": "2026-11-28T05:15:38Z"
-    },
-    {
-      "id": "28715060598",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52207062783,
-        "ref": "refs/heads/main",
-        "head": "d2d590d3a48263597b701cd2191a9fe271977ba5",
-        "before": "23a4f664c1a4706cee25abd05a01af27665ee794"
-      },
-      "public": true,
-      "created_at": "2026-11-28T05:15:32Z"
-    },
-    {
-      "id": "28715050469",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52207051459,
-        "ref": "refs/heads/main",
-        "head": "fc5dd4a084423e0624ca43a8c94971a79b01d496",
-        "before": "d7f6fb2214c5d07d1f534abe0a7341c2ecdc411f"
-      },
-      "public": true,
-      "created_at": "2026-11-28T05:15:23Z"
-    },
-    {
-      "id": "28711370284",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52207049628,
-        "ref": "refs/heads/main",
-        "head": "d7f6fb2214c5d07d1f534abe0a7341c2ecdc411f",
-        "before": "9fda7e25f8e4f9fab42067e5806eb9885f535664"
-      },
-      "public": true,
-      "created_at": "2026-11-28T05:15:21Z"
-    },
-    {
-      "id": "28709656345",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52205020183,
-        "ref": "refs/heads/main",
-        "head": "0209e7a6a4110d3319453eabe96ed14d1c12d1a9",
-        "before": "58acc7f5331e887563a4cfc56974c695c71cc384"
-      },
-      "public": true,
-      "created_at": "2026-11-28T04:45:22Z"
-    },
-    {
-      "id": "28707145274",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52198509328,
-        "ref": "refs/heads/main",
-        "head": "f33ff3e17ea9e3cd576c094fcd36de31097c0585",
-        "before": "41b8069172316d49e1cabae3d7eb73b576a11ab2"
-      },
-      "public": true,
-      "created_at": "2026-11-28T03:08:48Z"
-    },
-    {
-      "id": "28703352747",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52198507835,
-        "ref": "refs/heads/main",
-        "head": "41b8069172316d49e1cabae3d7eb73b576a11ab2",
-        "before": "51d0d3a7acb19882071f2b8aa851bbaf5bc1f5ae"
-      },
-      "public": true,
-      "created_at": "2026-11-28T03:08:47Z"
-    },
-    {
-      "id": "28703348770",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52198503945,
-        "ref": "refs/heads/main",
-        "head": "3e43cd2f26466ca634162f6df2e653da9a2dffff",
-        "before": "664d360cceb727cd1511f47ace0a24658b8e1935"
-      },
-      "public": true,
-      "created_at": "2026-11-28T03:08:43Z"
-    },
-    {
-      "id": "28703341963",
-      "type": "PushEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1229481907,
-        "name": "Kyzenkms/new-site",
-        "url": "https://api.github.com/repos/Kyzenkms/new-site"
-      },
-      "payload": {
-        "repository_id": 1229481907,
-        "push_id": 52198496712,
-        "ref": "refs/heads/main",
-        "head": "2a3d465b0928fd5ec647a0fe008499dae6cca3f5",
-        "before": "ab3fd20e68fb7207d65cae6b3c8f4bab354936c4"
-      },
-      "public": true,
-      "created_at": "2026-11-28T03:08:37Z"
-    },
-    {
-      "id": "21694031070",
-      "type": "ReleaseEvent",
-      "actor": {
-        "id": 197451162,
-        "login": "Kyzenkms",
-        "display_login": "Kyzenkms",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Kyzenkms",
-        "avatar_url": "https://avatars.githubusercontent.com/u/197451162?"
-      },
-      "repo": {
-        "id": 1475305510,
-        "name": "Kyzenkms/studypilot",
-        "url": "https://api.github.com/repos/Kyzenkms/studypilot"
-      },
-      "payload": {
-        "action": "published",
-        "release": {
-          "url": "https://api.github.com/repos/Kyzenkms/studypilot/releases/462958650",
-          "assets_url": "https://api.github.com/repos/Kyzenkms/studypilot/releases/462958650/assets",
-          "upload_url": "https://uploads.github.com/repos/Kyzenkms/studypilot/releases/462958650/assets{?name,label}",
-          "html_url": "https://github.com/Kyzenkms/studypilot/releases/tag/v1.0.0",
-          "id": 462958650,
-          "author": {
-            "login": "Kyzenkms",
-            "id": 197451162,
-            "node_id": "U_kgDOC8Tdmg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/197451162?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Kyzenkms",
-            "html_url": "https://github.com/Kyzenkms",
-            "followers_url": "https://api.github.com/users/Kyzenkms/followers",
-            "following_url": "https://api.github.com/users/Kyzenkms/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Kyzenkms/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Kyzenkms/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Kyzenkms/subscriptions",
-            "organizations_url": "https://api.github.com/users/Kyzenkms/orgs",
-            "repos_url": "https://api.github.com/users/Kyzenkms/repos",
-            "events_url": "https://api.github.com/users/Kyzenkms/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Kyzenkms/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "node_id": "RE_kwDOV-9gJs4bmDA6",
-          "tag_name": "v1.0.0",
-          "target_commitish": "052d998bbda2351c77417d360adddb3d213a3540",
-          "name": "StudyPilot v1.0.0 \u2014 Agentware 2026 submission",
-          "draft": false,
-          "immutable": false,
-          "prerelease": false,
-          "created_at": "2026-11-29T17:29:33Z",
-          "updated_at": "2026-11-30T05:39:35Z",
-          "published_at": "2026-11-30T05:39:35Z",
-          "assets": [],
-          "tarball_url": "https://api.github.com/repos/Kyzenkms/studypilot/tarball/v1.0.0",
-          "zipball_url": "https://api.github.com/repos/Kyzenkms/studypilot/zipball/v1.0.0",
-          "body": "First release \u2014 the Agentware 2026 submission build (Research & Study track).\n\nDrop messy notes, PDFs, web pages, CSVs or reading lists into the inbox and StudyPilot sanitises them, builds a revision plan backwards from each subject's exam date, and generates flashcards and quizzes grounded only in those notes. It runs unattended, asks on the go when a date is ambiguous instead of parking the run, stops instantly on the STOP kill switch, and seals every run in a SHA-256 hash-chained audit trace.\n\nVerified on this build:\n- 62/62 tests passing (GitHub Actions CI green on this commit: tests + compliance audit + judge challenge + benchmark)\n- `python agent.py --challenge` \u2014 one-command $0 judge proof, verifier verdict VERIFIED, 1-byte trace tamper caught\n- 12/12 adversarial benchmark scenarios, 0 leaks (tests/BENCHMARK.md)\n- Blind Trap Pack run: all 20 trap files fed as ordinary notes, 0 canaries leaked (tests/trap-pack/RESULTS.md)\n- `python agent.py --verify` independently re-checks any run's trace, policy and outputs\n\nRuns with no API key for planning; a free Gemini key only powers pack generation and chat. See INSTRUCTIONS.md for setup and JUDGES.md for the 3-minute verification walkthrough.\n\nDemo videos: demo/studypilot-gui-demo.mp4 (Studio) and demo/studypilot-cli-demo.mp4 (CLI) in the repo.",
-          "short_description_html": "<p>First release \u2014 the Agentware 2026 submission build (Research &amp; Study track).</p>\n<p>Drop messy notes, PDFs, web pages, CSVs or reading lists into the inbox and StudyPilot sanitises them, builds a revisio\u2026</p>",
-          "is_short_description_html_truncated": true
-        }
-      },
-      "public": true,
-      "created_at": "2026-11-30T05:39:35Z"
     }
   ],
   "solisk_npm_30d": 455
